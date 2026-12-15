@@ -1,0 +1,2772 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Dasar -->
+    <title>GALERI BATIK JOSJIS | Pesona Batik Pekalongan, Elegan di Setiap Penampilan</title>
+    <meta name="description" content="Menghadirkan koleksi batik pilihan dengan motif khas Pekalongan seperti Jlamprang dan Buketan, memadukan warisan budaya Nusantara dan gaya fashion modern.">
+    <meta name="keywords" content="Batik Pekalongan, Galeri Batik Josjis, Kemeja Batik, Sarung Batik, Kain Batik Jlamprang, Batik Buketan, Fashion Pria Batik">
+    <meta name="author" content="Galeri Batik Josjis">
+
+    <!-- Google Fonts: Cinzel / Playfair Display (Mewah) & Plus Jakarta Sans (Modern Minimalis) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon Profesional -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fbf8eb',
+                            100: '#f5eccd',
+                            200: '#ebd79b',
+                            300: '#dfbc62',
+                            400: '#d4a336',
+                            500: '#c58b23',
+                            600: '#a86d1b',
+                            700: '#865018',
+                            800: '#70411a',
+                            900: '#5f371a',
+                        },
+                        obsidian: {
+                            950: '#070707',
+                            900: '#0d0d0d',
+                            800: '#161616',
+                            700: '#222222',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS untuk Ornamen Batik Pekalongan (Jlamprang & Buketan) & Animasi -->
+    <style>
+        body {
+            background-color: #070707;
+            color: #f3f4f6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Pola Ornamen SVG Batik Jlamprang (Geometris Bintang 8 Penjuru khas Pekalongan) */
+        .bg-jlamprang {
+            background-color: #090909;
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4a336' stroke-width='0.6' stroke-opacity='0.14'%3E%3Ccircle cx='40' cy='40' r='28'/%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3Cpath d='M40 4 L40 76 M4 40 L76 40 M14.5 14.5 L65.5 65.5 M65.5 14.5 L14.5 65.5'/%3E%3Cpolygon points='40,12 46,34 68,40 46,46 40,68 34,46 12,40 34,34'/%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='80' cy='0' r='14'/%3E%3Ccircle cx='0' cy='80' r='14'/%3E%3Ccircle cx='80' cy='80' r='14'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Pola Ornamen SVG Batik Buketan (Floral Sulur khas Pekalongan) */
+        .bg-buketan {
+            background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4a336' stroke-width='0.7' stroke-opacity='0.12'%3E%3Cpath d='M60 20 C75 20, 85 35, 60 60 C35 35, 45 20, 60 20 Z'/%3E%3Cpath d='M60 100 C75 100, 85 85, 60 60 C35 85, 45 100, 60 100 Z'/%3E%3Cpath d='M20 60 C20 45, 35 35, 60 60 C35 85, 20 75, 20 60 Z'/%3E%3Cpath d='M100 60 C100 45, 85 35, 60 60 C85 85, 100 75, 100 60 Z'/%3E%3Ccircle cx='60' cy='60' r='8'/%3E%3Cpath d='M10 10 Q30 30 20 50 M110 10 Q90 30 100 50 M10 110 Q30 90 20 70 M110 110 Q90 90 100 70'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Efek Teks Emas Mewah */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f5eccd 0%, #d4a336 45%, #a86d1b 75%, #ebd79b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Tombol & Garis Emas Mewah */
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #ebd79b 0%, #d4a336 50%, #a86d1b 100%);
+        }
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #f5eccd 0%, #dfbc62 50%, #c58b23 100%);
+        }
+
+        /* Animasi Teks Bergerak (Marquee) Banner */
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 28s linear infinite;
+        }
+        .animate-marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Animasi Slide Hero & Efek Visual HD */
+        @keyframes kenBurns {
+            0% { transform: scale(1) translate(0, 0); }
+            50% { transform: scale(1.06) translate(-1%, -0.5%); }
+            100% { transform: scale(1.12) translate(1%, 0.5%); }
+        }
+        .animate-kenburns {
+            animation: kenBurns 14s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+
+        @keyframes goldShimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        .animate-shimmer {
+            background: linear-gradient(90deg, rgba(212,163,54,0.05) 25%, rgba(212,163,54,0.22) 50%, rgba(212,163,54,0.05) 75%);
+            background-size: 200% 100%;
+            animation: goldShimmer 5s infinite linear;
+        }
+
+        .img-hd-render {
+            image-rendering: -webkit-optimize-contrast;
+            backface-visibility: hidden;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            50% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+        }
+        .wa-pulse {
+            animation: pulseGlow 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="bg-obsidian-950 text-gray-100 antialiased selection:bg-gold-500 selection:text-black">
+
+    <!-- Container Notifikasi Toast Kustom (Pengganti alert()) -->
+    <div id="toast-container" class="fixed top-20 right-4 z-[9999] flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+    <!-- ===================================================================== -->
+    <!-- TAMPILAN TOKO UTAMA (STOREFRONT)                                      -->
+    <!-- ===================================================================== -->
+    <div id="storefront-view" class="min-h-screen flex flex-col">
+        
+        <!-- Top Bar Info -->
+        <div class="bg-obsidian-900 border-b border-gold-500/20 text-xs py-2 px-4 text-gray-300">
+            <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+                <p id="topbar-tagline" class="text-gold-300 font-medium tracking-wide">
+                    <i class="fa-solid fa-crown mr-1.5 text-gold-400"></i> Pesona Batik Pekalongan, Elegan di Setiap Penampilan.
+                </p>
+                <div class="flex items-center gap-4">
+                    <button onclick="openOrderHistoryModal()" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-clock-rotate-left text-gold-400"></i> Riwayat Pesanan
+                    </button>
+                    <span class="text-gray-600">|</span>
+                    <button onclick="toggleAdminView(true)" class="hover:text-gold-400 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-shield text-gold-400"></i> Panel Admin
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header / Navbar Utama -->
+        <header class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-md border-b border-gold-500/25">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20 gap-4">
+                    
+                    <!-- Logo & Identitas Brand -->
+                    <a href="#beranda" onclick="resetFilters()" class="flex items-center gap-3 group shrink-0">
+                        <!-- Ornamen Logo SVG Jlamprang Emas / Logo Kustom Admin -->
+                        <div id="nav-logo-container" class="w-11 h-11 rounded-xl bg-obsidian-900 border border-gold-400/60 flex items-center justify-center shadow-lg shadow-gold-500/10 group-hover:border-gold-300 transition overflow-hidden">
+                            <svg class="w-7 h-7 text-gold-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="32,4 38,24 58,32 38,40 32,60 26,40 6,32 26,24" fill="rgba(212,163,54,0.15)"/>
+                                <circle cx="32" cy="32" r="10"/>
+                                <circle cx="32" cy="32" r="3" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h1 id="nav-brand-name" class="font-serif text-lg sm:text-xl font-bold tracking-wider text-gold-gradient leading-none">
+                                GALERI BATIK JOSJIS
+                            </h1>
+                            <p id="nav-brand-subtitle" class="text-[10px] sm:text-xs text-gray-400 tracking-[0.2em] uppercase mt-1">Pekalongan Heritage</p>
+                        </div>
+                    </a>
+
+                    <!-- Menu Navigasi Desktop -->
+                    <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium">
+                        <a href="#beranda" onclick="resetFilters()" class="text-gray-200 hover:text-gold-400 transition">Beranda</a>
+                        <a href="#katalog" onclick="filterByCategory('Semua')" class="text-gray-200 hover:text-gold-400 transition">Semua Produk</a>
+                        <div class="relative group">
+                            <button class="text-gray-200 hover:text-gold-400 transition flex items-center gap-1 py-2">
+                                Kategori <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                            </button>
+                            <div id="nav-category-dropdown" class="absolute left-0 mt-1 w-52 rounded-xl bg-obsidian-900 border border-gold-500/30 shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2 z-50">
+                                <!-- Diisi dinamis oleh JS -->
+                            </div>
+                        </div>
+                        <a href="#tentang-kami" class="text-gray-200 hover:text-gold-400 transition">Tentang Kami</a>
+                        <a href="#kontak" class="text-gray-200 hover:text-gold-400 transition">Kontak</a>
+                    </nav>
+
+                    <!-- Kolom Pencarian & Keranjang -->
+                    <div class="flex items-center gap-2 sm:gap-3">
+                        <!-- Search Bar Desktop -->
+                        <div class="hidden md:flex items-center bg-obsidian-900 border border-gold-500/30 rounded-full px-3.5 py-1.5 focus-within:border-gold-400 transition w-56 lg:w-64">
+                            <i class="fa-solid fa-magnifying-glass text-gold-400 text-xs mr-2"></i>
+                            <input type="text" id="desktop-search" oninput="handleSearch(this.value)" placeholder="Cari motif, kemeja, kain..." class="bg-transparent text-sm text-gray-100 placeholder-gray-500 focus:outline-none w-full">
+                        </div>
+
+                        <!-- Tombol Keranjang Belanja -->
+                        <button onclick="openCartDrawer()" class="relative p-2.5 rounded-xl bg-obsidian-900 border border-gold-500/30 hover:border-gold-400 text-gold-300 transition" aria-label="Keranjang Belanja">
+                            <i class="fa-solid fa-bag-shopping text-lg"></i>
+                            <span id="cart-badge" class="absolute -top-1.5 -right-1.5 bg-gold-500 text-black text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                        </button>
+
+                        <!-- Tombol Menu Mobile -->
+                        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-obsidian-900 border border-gold-500/30 text-gold-300">
+                            <i class="fa-solid fa-bars text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Search Bar Mobile -->
+                <div class="md:hidden pb-3">
+                    <div class="flex items-center bg-obsidian-900 border border-gold-500/30 rounded-full px-4 py-2">
+                        <i class="fa-solid fa-magnifying-glass text-gold-400 text-sm mr-2.5"></i>
+                        <input type="text" id="mobile-search" oninput="handleSearch(this.value)" placeholder="Cari batik Pekalongan..." class="bg-transparent text-sm text-gray-100 placeholder-gray-500 focus:outline-none w-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Drawer Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-900 border-t border-gold-500/20 px-4 py-4 space-y-3">
+                <a href="#beranda" onclick="toggleMobileMenu(); resetFilters();" class="block py-2 text-gray-200 hover:text-gold-400 font-medium">Beranda</a>
+                <a href="#katalog" onclick="toggleMobileMenu(); filterByCategory('Semua');" class="block py-2 text-gray-200 hover:text-gold-400 font-medium">Semua Produk</a>
+                <div class="py-1">
+                    <p class="text-xs uppercase tracking-wider text-gold-400 mb-2">Kategori Pilihan</p>
+                    <div id="mobile-category-list" class="grid grid-cols-2 gap-2 pl-2">
+                        <!-- Diisi dinamis -->
+                    </div>
+                </div>
+                <a href="#tentang-kami" onclick="toggleMobileMenu()" class="block py-2 text-gray-200 hover:text-gold-400 font-medium">Tentang Kami</a>
+                <a href="#kontak" onclick="toggleMobileMenu()" class="block py-2 text-gray-200 hover:text-gold-400 font-medium">Kontak</a>
+            </div>
+        </header>
+
+        <!-- ================================================================= -->
+        <!-- HERO BANNER SLIDER (GAMBAR BERGERAK)                              -->
+        <!-- ================================================================= -->
+        <section id="beranda" class="relative w-full h-[530px] sm:h-[610px] lg:h-[670px] overflow-hidden bg-obsidian-900 border-b border-gold-500/25">
+            <div id="hero-slides-container" class="relative w-full h-full">
+                <!-- Slide dirender oleh JavaScript -->
+            </div>
+
+            <!-- Kontrol Prev / Next -->
+            <button onclick="prevSlide()" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/60 border border-gold-400/40 text-gold-300 hover:bg-gold-500 hover:text-black transition flex items-center justify-center">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button onclick="nextSlide()" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/60 border border-gold-400/40 text-gold-300 hover:bg-gold-500 hover:text-black transition flex items-center justify-center">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <!-- Indikator Dots -->
+            <div id="hero-dots" class="absolute bottom-14 left-1/2 -translate-x-1/2 z-20 flex gap-2.5"></div>
+
+            <!-- Running Text / Teks Bergerak Mewah di Bagian Bawah Banner -->
+            <div class="absolute bottom-0 inset-x-0 z-20 bg-obsidian-950/90 backdrop-blur-md border-t border-gold-500/40 py-2.5 overflow-hidden">
+                <div id="hero-marquee-track" class="animate-marquee-track items-center text-xs sm:text-sm font-medium tracking-wider text-gold-300">
+                    <!-- Diisi dinamis oleh JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- KATEGORI UNGGULAN (KAIN, SARUNG, KEMEJA, BAJU BATIK, FASHION PRIA)-->
+        <!-- ================================================================= -->
+        <section class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Koleksi Kurasi</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">Kategori Batik Pilihan</h2>
+                <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+            </div>
+
+            <div id="category-cards-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
+                <!-- Kartu Kategori dirender oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- BANNER PROMO & VOUCHER DISKON                                     -->
+        <!-- ================================================================= -->
+        <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+            <div class="relative rounded-2xl overflow-hidden border border-gold-500/40 bg-gradient-to-r from-obsidian-900 via-[#1b1408] to-obsidian-900 p-6 sm:p-10 shadow-2xl bg-buketan animate-shimmer">
+                <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+                    <div class="text-center lg:text-left">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-semibold tracking-wider uppercase mb-3">
+                            <i class="fa-solid fa-ticket mr-1"></i> Penawaran Spesial Pelanggan
+                        </span>
+                        <h3 id="promo-banner-title" class="font-serif text-2xl sm:text-3xl font-bold text-gold-gradient">
+                            Diskon Eksklusif Koleksi Jlamprang & Buketan
+                        </h3>
+                        <p id="promo-banner-desc" class="text-gray-300 text-sm sm:text-base mt-2 max-w-xl">
+                            Gunakan kode voucher spesial saat checkout untuk mendapatkan potongan harga langsung pada setiap pembelian busana batik premium.
+                        </p>
+                    </div>
+                    <div id="active-vouchers-list" class="flex flex-wrap justify-center gap-3">
+                        <!-- Voucher dirender dinamis -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- KATALOG PRODUK (TERBARU, TERLARIS, & SEMUA PRODUK)                -->
+        <!-- ================================================================= -->
+        <section id="katalog" class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <!-- Header Filter & Tab -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 pb-6 border-b border-gold-500/20">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Mahakarya Pekalongan</span>
+                    <h2 id="catalog-heading" class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Koleksi Batik Pilihan</h2>
+                </div>
+
+                <!-- Filter Label & Urutkan -->
+                <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                    <button onclick="filterByTag('Semua')" data-tag="Semua" class="tag-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-gold-500 text-black transition">
+                        Semua
+                    </button>
+                    <button onclick="filterByTag('Terbaru')" data-tag="Terbaru" class="tag-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-obsidian-900 border border-gold-500/30 text-gray-300 hover:border-gold-400 transition">
+                        <i class="fa-solid fa-sparkles text-gold-400 mr-1"></i> Produk Terbaru
+                    </button>
+                    <button onclick="filterByTag('Terlaris')" data-tag="Terlaris" class="tag-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-obsidian-900 border border-gold-500/30 text-gray-300 hover:border-gold-400 transition">
+                        <i class="fa-solid fa-fire text-amber-500 mr-1"></i> Produk Terlaris
+                    </button>
+                    <select id="sort-select" onchange="applyFilters()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm bg-obsidian-900 border border-gold-500/30 text-gray-200 focus:outline-none focus:border-gold-400">
+                        <option value="default">Urutkan: Unggulan</option>
+                        <option value="price-asc">Harga: Terendah</option>
+                        <option value="price-desc">Harga: Tertinggi</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filter Pill Kategori -->
+            <div id="category-pills" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+                <!-- Diisi dinamis -->
+            </div>
+
+            <!-- Grid Produk -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Kartu Produk dirender oleh JavaScript -->
+            </div>
+
+            <!-- Empty State jika pencarian tidak ditemukan -->
+            <div id="empty-products" class="hidden text-center py-16 bg-obsidian-900/50 rounded-2xl border border-gold-500/20">
+                <i class="fa-solid fa-magnifying-glass text-4xl text-gold-500/50 mb-4"></i>
+                <h3 class="font-serif text-xl text-white">Produk Tidak Ditemukan</h3>
+                <p class="text-gray-400 text-sm mt-1">Coba kata kunci lain atau atur ulang filter kategori Anda.</p>
+                <button onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-gold-gradient text-black font-semibold text-sm">
+                    Tampilkan Semua Produk
+                </button>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TENTANG KAMI (FILOSOFI BATIK PEKALONGAN)                          -->
+        <!-- ================================================================= -->
+        <section id="tentang-kami" class="py-16 bg-obsidian-900 border-y border-gold-500/20 bg-jlamprang">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div class="relative">
+                        <div class="rounded-2xl overflow-hidden border-2 border-gold-500/40 shadow-2xl group">
+                            <img id="about-image" src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=90" 
+                                 onerror="this.src='https://placehold.co/800x600/161616/d4a336?text=Galeri+Batik+Josjis'"
+                                 alt="Pengrajin Batik Pekalongan" class="w-full h-[380px] object-cover img-hd-render group-hover:scale-105 transition duration-700">
+                        </div>
+                        <div class="hidden sm:block absolute -bottom-5 -right-5 bg-obsidian-950 border border-gold-400/50 p-5 rounded-2xl shadow-xl max-w-xs animate-float">
+                            <p class="font-serif text-gold-400 font-bold text-lg">Warisan Asli Pekalongan</p>
+                            <p class="text-xs text-gray-300 mt-1">Motif Jlamprang & Buketan dikerjakan dengan ketelitian tinggi oleh pembatik berpengalaman.</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-5">
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Tentang Brand Kami</span>
+                        <h2 id="about-title" class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+                            GALERI BATIK JOSJIS
+                        </h2>
+                        <p id="about-description" class="text-gray-300 leading-relaxed text-sm sm:text-base">
+                            Menghadirkan koleksi batik pilihan dengan motif khas Pekalongan, memadukan warisan budaya Nusantara dan gaya fashion modern. Setiap helai kain dan jahitan busana kami dirancang untuk memberikan aura wibawa, kenyamanan maksimal, dan kemewahan berkelas.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-obsidian-950/80 border border-gold-500/25">
+                                <h4 class="font-serif text-gold-400 font-semibold text-base mb-1"><i class="fa-solid fa-star-of-life mr-2"></i>Motif Jlamprang</h4>
+                                <p class="text-xs text-gray-400">Simbol keharmonisan geometris 8 penjuru mata angin khas pesisir Pekalongan.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-obsidian-950/80 border border-gold-500/25">
+                                <h4 class="font-serif text-gold-400 font-semibold text-base mb-1"><i class="fa-solid fa-spa mr-2"></i>Motif Buketan</h4>
+                                <p class="text-xs text-gray-400">Keindahan rangkaian bunga klasik yang anggun, elegan, dan tak lekang oleh waktu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TESTIMONI PELANGGAN                                               -->
+        <!-- ================================================================= -->
+        <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Ulasan Terpercaya</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-2">Kata Pelanggan Kami</h2>
+                <div class="w-24 h-0.5 bg-gold-gradient mx-auto mt-4"></div>
+            </div>
+
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimoni dirender oleh JS -->
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- FOOTER TOKO                                                       -->
+        <!-- ================================================================= -->
+        <footer id="kontak" class="mt-auto bg-obsidian-900 border-t border-gold-500/30 pt-14 pb-8 bg-buketan">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-gold-500/20">
+                    <!-- Kolom 1: Brand -->
+                    <div class="space-y-4">
+                        <h3 id="footer-brand-name" class="font-serif text-xl font-bold text-gold-gradient">GALERI BATIK JOSJIS</h3>
+                        <p id="footer-tagline" class="text-gold-300 text-xs italic">"Pesona Batik Pekalongan, Elegan di Setiap Penampilan."</p>
+                        <p id="footer-desc" class="text-gray-400 text-sm leading-relaxed">
+                            Menghadirkan koleksi batik pilihan dengan motif khas Pekalongan, memadukan warisan budaya Nusantara dan gaya fashion modern.
+                        </p>
+                        <div id="footer-socials" class="flex items-center gap-3 pt-2">
+                            <!-- Link Sosial Media dirender dinamis -->
+                        </div>
+                    </div>
+
+                    <!-- Kolom 2: Navigasi -->
+                    <div>
+                        <h4 class="font-serif text-white font-semibold mb-4 tracking-wide">Menu Utama</h4>
+                        <ul class="space-y-2.5 text-sm text-gray-400">
+                            <li><a href="#beranda" class="hover:text-gold-400 transition">Beranda</a></li>
+                            <li><a href="#katalog" onclick="filterByCategory('Semua')" class="hover:text-gold-400 transition">Semua Produk</a></li>
+                            <li><a href="#katalog" onclick="filterByTag('Terbaru')" class="hover:text-gold-400 transition">Koleksi Terbaru</a></li>
+                            <li><a href="#katalog" onclick="filterByTag('Terlaris')" class="hover:text-gold-400 transition">Produk Terlaris</a></li>
+                            <li><a href="#tentang-kami" class="hover:text-gold-400 transition">Tentang Kami</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 3: Kategori -->
+                    <div>
+                        <h4 class="font-serif text-white font-semibold mb-4 tracking-wide">Kategori Batik</h4>
+                        <ul id="footer-categories" class="space-y-2.5 text-sm text-gray-400">
+                            <!-- Diisi dinamis -->
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 4: Kontak & Alamat -->
+                    <div>
+                        <h4 class="font-serif text-white font-semibold mb-4 tracking-wide">Hubungi Kami</h4>
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-gold-400 mt-1"></i>
+                                <span id="footer-address">Jl. Hayam Wuruk No. 88, Kauman, Kota Pekalongan, Jawa Tengah</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-brands fa-whatsapp text-gold-400 text-base"></i>
+                                <span id="footer-wa-display">083833159930</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-envelope text-gold-400"></i>
+                                <span id="footer-email">admin@galeribatikjosjis.com</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-clock text-gold-400"></i>
+                                <span id="footer-hours">Senin - Minggu: 08.00 - 21.00 WIB</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                    <p id="footer-copyright">&copy; 2026 GALERI BATIK JOSJIS. Hak Cipta Dilindungi Undang-Undang.</p>
+                    <p>Batik Asli Pekalongan &bull; Jlamprang &amp; Buketan Heritage</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Tombol WhatsApp Mengambang (Floating WA) -->
+        <button onclick="openWhatsAppConsultation()" class="fixed bottom-6 right-6 z-40 bg-[#25D366] hover:bg-[#20bd5a] text-white px-4 py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 wa-pulse transition transform hover:scale-105" title="Konsultasi via WhatsApp">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+            <span class="hidden sm:inline font-semibold text-sm">Konsultasi Batik</span>
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL DETAIL PRODUK                                                   -->
+    <!-- ===================================================================== -->
+    <div id="product-detail-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm overflow-y-auto p-4 flex items-center justify-center">
+        <div class="bg-obsidian-900 border border-gold-500/40 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl my-8 relative">
+            <button onclick="closeProductModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/70 border border-gold-500/30 text-gray-300 hover:text-gold-400 flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div id="product-detail-content" class="p-6 sm:p-8">
+                <!-- Konten detail produk & rekomendasi dirender JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- DRAWER KERANJANG BELANJA & CHECKOUT                                   -->
+    <!-- ================================================================= -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex justify-end">
+        <div class="bg-obsidian-900 border-l border-gold-500/30 w-full max-w-lg h-full flex flex-col shadow-2xl">
+            <!-- Header Drawer -->
+            <div class="p-5 border-b border-gold-500/20 flex items-center justify-between bg-obsidian-950">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-gold-400 text-xl"></i>
+                    <h3 class="font-serif text-lg font-bold text-white">Keranjang & Checkout</h3>
+                </div>
+                <button onclick="closeCartDrawer()" class="w-9 h-9 rounded-lg bg-obsidian-800 text-gray-300 hover:text-gold-400 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Konten Scrollable Keranjang + Form Checkout -->
+            <div class="flex-1 overflow-y-auto p-5 space-y-6">
+                <!-- Daftar Item Keranjang -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-wider text-gold-400 font-semibold mb-3">Item Belanja Anda</h4>
+                    <div id="cart-items-container" class="space-y-3">
+                        <!-- Item keranjang dirender JS -->
+                    </div>
+                </div>
+
+                <!-- Form Checkout (Muncul jika keranjang tidak kosong) -->
+                <div id="checkout-form-section" class="hidden space-y-5 pt-4 border-t border-gold-500/20">
+                    <!-- Kode Voucher -->
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gold-400 font-semibold mb-2">Kode Voucher Diskon</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="voucher-input" placeholder="Masukkan kode (cth: JOSJIS10)" class="flex-1 bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2 text-sm text-white uppercase focus:outline-none focus:border-gold-400">
+                            <button type="button" onclick="applyVoucher()" class="px-4 py-2 rounded-xl bg-obsidian-800 border border-gold-400/50 text-gold-300 hover:bg-gold-500 hover:text-black text-sm font-semibold transition">
+                                Pakai
+                            </button>
+                        </div>
+                        <p id="voucher-status" class="text-xs mt-1.5"></p>
+                    </div>
+
+                    <!-- Data Pembeli -->
+                    <div class="space-y-3">
+                        <h4 class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Data Pengiriman Pembeli</h4>
+                        <div>
+                            <label class="block text-xs text-gray-400 mb-1">Nama Lengkap *</label>
+                            <input type="text" id="cust-name" required placeholder="Nama penerima paket" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold-400">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-400 mb-1">Nomor WhatsApp / HP *</label>
+                            <input type="tel" id="cust-phone" required placeholder="Contoh: 081234567890" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold-400">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-400 mb-1">Alamat Lengkap (Jalan, Kec, Kota, Kode Pos) *</label>
+                            <textarea id="cust-address" rows="2" required placeholder="Tulis alamat lengkap pengiriman..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-gold-400"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Pilihan Pengiriman -->
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gold-400 font-semibold mb-2">Pilihan Kurir Pengiriman</label>
+                        <select id="shipping-method" onchange="updateCartSummary()" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold-400">
+                            <option value="JNE Reguler|20000">JNE Reguler (2-3 Hari) - Rp 20.000</option>
+                            <option value="J&T Express|22000">J&T Express (2-3 Hari) - Rp 22.000</option>
+                            <option value="SiCepat BEST|30000">SiCepat BEST (Besok Sampai) - Rp 30.000</option>
+                            <option value="Ambil di Galeri Pekalongan|0">Ambil Langsung di Galeri Pekalongan - Gratis</option>
+                        </select>
+                    </div>
+
+                    <!-- Pilihan Metode Pembayaran -->
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gold-400 font-semibold mb-2">Metode Pembayaran</label>
+                        <div id="checkout-payment-options" class="grid grid-cols-2 gap-2.5">
+                            <!-- Diisi dinamis berdasarkan pengaturan metode pembayaran aktif di Admin -->
+                        </div>
+                        <div id="payment-instruction-box" class="mt-3 p-3 rounded-xl bg-obsidian-950 border border-gold-500/25 text-xs text-gray-300">
+                            <!-- Instruksi pembayaran dinamis -->
+                        </div>
+                    </div>
+
+                    <!-- Ringkasan Biaya -->
+                    <div class="p-4 rounded-xl bg-obsidian-950 border border-gold-500/30 space-y-2 text-sm">
+                        <div class="flex justify-between text-gray-400">
+                            <span>Subtotal Produk</span>
+                            <span id="summary-subtotal">Rp 0</span>
+                        </div>
+                        <div class="flex justify-between text-emerald-400 hidden" id="summary-discount-row">
+                            <span>Diskon Voucher</span>
+                            <span id="summary-discount">- Rp 0</span>
+                        </div>
+                        <div class="flex justify-between text-gray-400">
+                            <span>Ongkos Kirim</span>
+                            <span id="summary-shipping">Rp 20.000</span>
+                        </div>
+                        <div class="pt-2 border-t border-gold-500/20 flex justify-between font-bold text-base text-gold-400">
+                            <span>Total Pembayaran</span>
+                            <span id="summary-total">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Tombol Checkout -->
+            <div id="cart-footer" class="hidden p-4 border-t border-gold-500/20 bg-obsidian-950">
+                <button onclick="processCheckout()" class="w-full py-3.5 rounded-xl bg-[#25D366] hover:bg-[#1fb858] text-black font-bold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg transition">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Pesan & Konfirmasi via WhatsApp
+                </button>
+                <p class="text-[11px] text-gray-400 text-center mt-2">
+                    Pesanan akan dicatat di sistem & diteruskan otomatis ke WhatsApp Admin.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL RIWAYAT PESANAN PELANGGAN                                       -->
+    <!-- ===================================================================== -->
+    <div id="order-history-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm overflow-y-auto p-4 flex items-center justify-center">
+        <div class="bg-obsidian-900 border border-gold-500/40 rounded-2xl max-w-3xl w-full p-6 shadow-2xl my-8">
+            <div class="flex items-center justify-between pb-4 border-b border-gold-500/20 mb-5">
+                <h3 class="font-serif text-xl font-bold text-gold-gradient"><i class="fa-solid fa-receipt mr-2"></i>Riwayat Pesanan Anda</h3>
+                <button onclick="closeOrderHistoryModal()" class="w-9 h-9 rounded-lg bg-obsidian-800 text-gray-300 hover:text-gold-400">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="customer-orders-list" class="space-y-4 max-h-[65vh] overflow-y-auto pr-1">
+                <!-- Riwayat pesanan dirender JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- DASHBOARD ADMIN & LOGIN ADMIN (TERINTEGRASI PENUH)                    -->
+    <!-- ===================================================================== -->
+    <div id="admin-view" class="hidden min-h-screen bg-obsidian-950 text-gray-100">
+        
+        <!-- Layar Login Admin -->
+        <div id="admin-login-screen" class="min-h-screen flex items-center justify-center p-4 bg-jlamprang">
+            <div class="bg-obsidian-900 border border-gold-500/40 rounded-2xl max-w-md w-full p-8 shadow-2xl">
+                <div class="text-center mb-6">
+                    <div class="w-14 h-14 rounded-2xl bg-obsidian-950 border border-gold-400/60 flex items-center justify-center mx-auto mb-3 text-gold-400 text-2xl">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h2 class="font-serif text-2xl font-bold text-gold-gradient">ADMIN PORTAL</h2>
+                    <p class="text-xs text-gray-400 mt-1">GALERI BATIK JOSJIS MANAGEMENT SYSTEM</p>
+                </div>
+
+                <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Username Admin</label>
+                        <input type="text" id="admin-username" required placeholder="Masukkan username" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Password</label>
+                        <input type="password" id="admin-password" required placeholder="Masukkan password" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gold-gradient text-black font-bold text-sm shadow-lg transition">
+                        Masuk ke Dashboard Admin
+                    </button>
+                </form>
+
+                <div class="mt-6 pt-4 border-t border-gold-500/20 flex justify-between items-center text-xs">
+                    <button onclick="toggleAdminView(false)" class="text-gray-400 hover:text-gold-400 transition">
+                        <i class="fa-solid fa-arrow-left mr-1"></i> Kembali ke Toko
+                    </button>
+                    <span class="text-gray-500">Sesi Aman Terenkripsi</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel Dashboard Admin (Setelah Login Berhasil) -->
+        <div id="admin-dashboard-screen" class="hidden min-h-screen flex flex-col lg:flex-row">
+            <!-- Sidebar Admin -->
+            <aside class="w-full lg:w-64 bg-obsidian-900 border-b lg:border-b-0 lg:border-r border-gold-500/25 shrink-0 flex flex-col">
+                <div class="p-5 border-b border-gold-500/20 flex items-center justify-between">
+                    <div>
+                        <h2 class="font-serif font-bold text-gold-gradient text-base">BATIK JOSJIS</h2>
+                        <span class="text-[11px] text-emerald-400 flex items-center gap-1 mt-0.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span> Admin Aktif
+                        </span>
+                    </div>
+                    <button onclick="toggleAdminView(false)" class="lg:hidden px-3 py-1.5 rounded-lg bg-obsidian-800 text-xs text-gold-300">
+                        Lihat Toko
+                    </button>
+                </div>
+
+                <nav class="p-3 flex lg:flex-col gap-1.5 overflow-x-auto">
+                    <button onclick="switchAdminTab('overview')" data-admintab="overview" class="admin-tab-btn active-tab flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-gold-500 text-black whitespace-nowrap">
+                        <i class="fa-solid fa-chart-line w-4"></i> Ringkasan & Laporan
+                    </button>
+                    <button onclick="switchAdminTab('products')" data-admintab="products" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap">
+                        <i class="fa-solid fa-shirt w-4"></i> Kelola Produk
+                    </button>
+                    <button onclick="switchAdminTab('orders')" data-admintab="orders" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap">
+                        <i class="fa-solid fa-cart-flatbed w-4"></i> Pesanan Pelanggan
+                    </button>
+                    <button onclick="switchAdminTab('categories')" data-admintab="categories" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap">
+                        <i class="fa-solid fa-tags w-4"></i> Kategori & Voucher
+                    </button>
+                    <button onclick="switchAdminTab('banners')" data-admintab="banners" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap">
+                        <i class="fa-solid fa-images w-4"></i> Banner & Testimoni
+                    </button>
+                    <button onclick="switchAdminTab('settings')" data-admintab="settings" class="admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap">
+                        <i class="fa-solid fa-gear w-4"></i> Pengaturan Toko & WA
+                    </button>
+                </nav>
+
+                <div class="mt-auto p-4 border-t border-gold-500/20 hidden lg:flex flex-col gap-2">
+                    <button onclick="toggleAdminView(false)" class="w-full py-2.5 rounded-xl bg-obsidian-800 border border-gold-500/30 text-gold-300 hover:bg-obsidian-700 text-xs font-semibold">
+                        <i class="fa-solid fa-store mr-1.5"></i> Buka Halaman Toko
+                    </button>
+                    <button onclick="handleAdminLogout()" class="w-full py-2.5 rounded-xl bg-red-950/60 border border-red-500/30 text-red-300 hover:bg-red-900/60 text-xs font-semibold">
+                        <i class="fa-solid fa-right-from-bracket mr-1.5"></i> Keluar (Logout)
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Konten Utama Admin -->
+            <main class="flex-1 p-4 sm:p-8 overflow-y-auto max-h-screen">
+                
+                <!-- TAB 1: RINGKASAN & LAPORAN PENJUALAN -->
+                <div id="admin-tab-overview" class="admin-section space-y-6">
+                    <div class="flex flex-wrap justify-between items-center gap-4">
+                        <div>
+                            <h1 class="font-serif text-2xl font-bold text-white">Laporan Penjualan & Statistik</h1>
+                            <p class="text-xs text-gray-400">Pantau performa penjualan dan stok Galeri Batik Josjis secara real-time.</p>
+                        </div>
+                        <button onclick="exportSalesReportCSV()" class="px-4 py-2 rounded-xl bg-gold-gradient text-black font-semibold text-xs sm:text-sm">
+                            <i class="fa-solid fa-file-csv mr-1.5"></i> Unduh Laporan CSV
+                        </button>
+                    </div>
+
+                    <!-- KPI Cards -->
+                    <div id="admin-kpi-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Diisi dinamis oleh JS -->
+                    </div>
+
+                    <!-- Tabel Laporan Transaksi Terbaru -->
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-5">
+                        <h3 class="font-serif text-lg font-bold text-gold-400 mb-4">Ringkasan Transaksi Masuk</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                    <tr>
+                                        <th class="py-3 px-3">ID Order</th>
+                                        <th class="py-3 px-3">Tanggal</th>
+                                        <th class="py-3 px-3">Pelanggan</th>
+                                        <th class="py-3 px-3">Total Belanja</th>
+                                        <th class="py-3 px-3">Metode</th>
+                                        <th class="py-3 px-3">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="overview-orders-table" class="divide-y divide-gray-800"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: KELOLA PRODUK (TAMBAH, EDIT, HAPUS, FOTO, VARIASI, STOK) -->
+                <div id="admin-tab-products" class="admin-section hidden space-y-6">
+                    <div class="flex flex-wrap justify-between items-center gap-4">
+                        <div>
+                            <h1 class="font-serif text-2xl font-bold text-white">Manajemen Produk Batik</h1>
+                            <p class="text-xs text-gray-400">Tambah produk baru, unggah foto, atur harga diskon, stok, dan variasi ukuran/warna.</p>
+                        </div>
+                        <button onclick="openProductFormModal()" class="px-4 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-xs sm:text-sm">
+                            <i class="fa-solid fa-plus mr-1.5"></i> Tambah Produk Baru
+                        </button>
+                    </div>
+
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-5 overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                <tr>
+                                    <th class="py-3 px-3">Foto</th>
+                                    <th class="py-3 px-3">Nama Produk</th>
+                                    <th class="py-3 px-3">Kategori</th>
+                                    <th class="py-3 px-3">Harga & Diskon</th>
+                                    <th class="py-3 px-3">Stok</th>
+                                    <th class="py-3 px-3">Label</th>
+                                    <th class="py-3 px-3 text-right">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-products-table" class="divide-y divide-gray-800"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 3: KELOLA PESANAN PELANGGAN -->
+                <div id="admin-tab-orders" class="admin-section hidden space-y-6">
+                    <div>
+                        <h1 class="font-serif text-2xl font-bold text-white">Pesanan Pelanggan</h1>
+                        <p class="text-xs text-gray-400">Ubah status pesanan, cek detail pengiriman, atau hubungi pembeli via WhatsApp.</p>
+                    </div>
+
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-5 overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                <tr>
+                                    <th class="py-3 px-3">Order ID</th>
+                                    <th class="py-3 px-3">Pelanggan & Alamat</th>
+                                    <th class="py-3 px-3">Item Pesanan</th>
+                                    <th class="py-3 px-3">Total & Kurir</th>
+                                    <th class="py-3 px-3">Status Pesanan</th>
+                                    <th class="py-3 px-3 text-right">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-orders-table" class="divide-y divide-gray-800"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 4: KELOLA KATEGORI & VOUCHER DISKON -->
+                <div id="admin-tab-categories" class="admin-section hidden space-y-8">
+                    <!-- Manajemen Kategori -->
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6">
+                        <h2 class="font-serif text-xl font-bold text-gold-400 mb-4">Kelola Kategori Produk (Edit, Tambah, Hapus & Foto Galeri)</h2>
+                        <form onsubmit="addCategory(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+                            <input type="text" id="new-cat-name" required placeholder="Nama Kategori Baru (cth: Batik Tulis Sutra)" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-4 py-2.5 text-sm text-white">
+                            <div class="flex items-center gap-2 bg-obsidian-950 border border-gold-500/30 rounded-xl px-3 py-1.5">
+                                <input type="file" accept="image/*" onchange="handleFileToInput(event, 'new-cat-img')" class="text-[11px] text-gray-300 w-28 shrink-0">
+                                <input type="text" id="new-cat-img" placeholder="URL / File Gambar" class="bg-transparent text-xs text-white focus:outline-none w-full">
+                            </div>
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-sm">Tambah Kategori</button>
+                        </form>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                    <tr>
+                                        <th class="py-2.5 px-3">Foto</th>
+                                        <th class="py-2.5 px-3">Nama Kategori (Klik Edit Langsung)</th>
+                                        <th class="py-2.5 px-3">Ganti Foto Galeri / URL</th>
+                                        <th class="py-2.5 px-3 text-right">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-categories-table" class="divide-y divide-gray-800"></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Manajemen Voucher Promo -->
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6">
+                        <h2 class="font-serif text-xl font-bold text-gold-400 mb-4">Kelola Kode Voucher Diskon</h2>
+                        <form onsubmit="addVoucher(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-3 mb-6">
+                            <input type="text" id="new-voucher-code" required placeholder="Kode (cth: JOSJIS20)" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white uppercase">
+                            <select id="new-voucher-type" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                                <option value="percent">Persentase (%)</option>
+                                <option value="fixed">Potongan Nominal (Rp)</option>
+                            </select>
+                            <input type="number" id="new-voucher-value" required placeholder="Nilai (cth: 10 atau 25000)" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-sm">Tambah Voucher</button>
+                        </form>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                    <tr>
+                                        <th class="py-2.5 px-3">Kode Voucher</th>
+                                        <th class="py-2.5 px-3">Tipe</th>
+                                        <th class="py-2.5 px-3">Nilai Diskon</th>
+                                        <th class="py-2.5 px-3 text-right">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-vouchers-table" class="divide-y divide-gray-800"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: BANNER PROMOSI & TESTIMONI -->
+                <div id="admin-tab-banners" class="admin-section hidden space-y-8">
+                    <!-- Kelola Hero Banner -->
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6">
+                        <h2 class="font-serif text-xl font-bold text-gold-400 mb-4">Kelola Banner Slider Utama (Unggah dari Galeri / File atau URL)</h2>
+                        <form onsubmit="addBanner(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                            <input type="text" id="banner-subtitle" required placeholder="Sub-judul (cth: Koleksi Eksklusif 2026)" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <input type="text" id="banner-title" required placeholder="Judul Utama Banner" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <input type="text" id="banner-desc" required placeholder="Deskripsi Singkat Banner" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <div class="flex flex-col sm:flex-row gap-2">
+                                <div class="flex-1 flex items-center gap-2 bg-obsidian-950 border border-gold-500/30 rounded-xl px-3 py-1.5">
+                                    <input type="file" accept="image/*" onchange="handleFileToInput(event, 'banner-img')" class="text-xs text-gray-300 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-gold-500 file:text-black">
+                                    <input type="text" id="banner-img" required placeholder="atau URL Gambar Banner" class="bg-transparent text-xs text-white focus:outline-none w-full">
+                                </div>
+                                <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-sm shrink-0">Tambah Banner</button>
+                            </div>
+                        </form>
+                        <div id="admin-banners-list" class="space-y-3"></div>
+                    </div>
+
+                    <!-- Kelola Testimoni Pelanggan -->
+                    <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6">
+                        <h2 class="font-serif text-xl font-bold text-gold-400 mb-4">Kelola Testimoni Pelanggan (Edit, Tambah, Hapus)</h2>
+                        <form onsubmit="addTestimonial(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+                            <input type="text" id="testi-name" required placeholder="Nama Pelanggan" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <input type="text" id="testi-city" required placeholder="Kota / Profesi" class="bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <div class="flex gap-2">
+                                <input type="text" id="testi-text" required placeholder="Isi Testimoni" class="flex-1 bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                                <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-sm">Tambah</button>
+                            </div>
+                        </form>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="text-xs uppercase text-gray-400 border-b border-gold-500/20">
+                                    <tr>
+                                        <th class="py-2.5 px-3">Pelanggan</th>
+                                        <th class="py-2.5 px-3">Kota</th>
+                                        <th class="py-2.5 px-3">Testimoni</th>
+                                        <th class="py-2.5 px-3 text-right">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-testimonials-table" class="divide-y divide-gray-800"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 6: PENGATURAN TOKO, WHATSAPP, METODE PEMBAYARAN & FOOTER -->
+                <div id="admin-tab-settings" class="admin-section hidden space-y-6">
+                    <form onsubmit="saveStoreSettings(event)" class="space-y-6">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h1 class="font-serif text-2xl font-bold text-white">Pengaturan Identitas, WhatsApp & Pembayaran</h1>
+                                <p class="text-xs text-gray-400">Semua perubahan langsung tersimpan dan tampil di halaman toko.</p>
+                            </div>
+                            <button type="submit" class="px-6 py-3 rounded-xl bg-gold-gradient text-black font-bold text-sm shadow-lg">
+                                <i class="fa-solid fa-floppy-disk mr-1.5"></i> Simpan Semua Pengaturan
+                            </button>
+                        </div>
+
+                        <!-- Pengaturan Identitas & WhatsApp -->
+                        <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="md:col-span-2">
+                                <h3 class="font-serif text-lg font-bold text-gold-400 border-b border-gold-500/20 pb-2">Identitas Brand, Logo & Nomor WhatsApp Admin</h3>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Nama Toko</label>
+                                <input type="text" id="set-brand-name" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Sub-judul Logo (Header)</label>
+                                <input type="text" id="set-brand-subtitle" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div class="md:col-span-2 p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/25 space-y-2">
+                                <label class="block text-xs text-gold-400 font-semibold">Logo Toko (Unggah File Gambar atau Masukkan URL; Kosongkan untuk Ornamen Emas Default)</label>
+                                <div class="flex flex-col sm:flex-row gap-3 items-center">
+                                    <input type="file" accept="image/*" onchange="handleLogoUpload(event)" class="text-xs text-gray-300 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-gold-500 file:text-black hover:file:bg-gold-400">
+                                    <input type="text" id="set-logo-url" placeholder="URL Logo (Opsional)" class="flex-1 w-full bg-obsidian-900 border border-gold-500/30 rounded-lg px-3 py-2 text-xs text-white">
+                                    <button type="button" onclick="document.getElementById('set-logo-url').value=''" class="px-3 py-2 rounded-lg bg-obsidian-800 text-xs text-gray-300 hover:text-gold-400">Reset Default</button>
+                                </div>
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-xs text-gold-400 font-semibold mb-1">Nomor WhatsApp Admin (Format: 08... atau 628...)</label>
+                                <input type="text" id="set-wa-number" class="w-full bg-obsidian-950 border border-gold-400 rounded-xl px-3.5 py-2.5 text-sm text-white font-semibold">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-xs text-gray-400 mb-1">Tagline Brand</label>
+                                <input type="text" id="set-tagline" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-xs text-gray-400 mb-1">Deskripsi Brand / Tentang Kami</label>
+                                <textarea id="set-description" rows="2" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2 text-sm text-white"></textarea>
+                            </div>
+                            <div class="md:col-span-2 p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/25 space-y-2">
+                                <label class="block text-xs text-gold-400 font-semibold">Foto Seksi Tentang Kami (Unggah Galeri atau URL)</label>
+                                <div class="flex flex-col sm:flex-row gap-3 items-center">
+                                    <input type="file" accept="image/*" onchange="handleFileToInput(event, 'set-about-img')" class="text-xs text-gray-300 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-gold-500 file:text-black">
+                                    <input type="text" id="set-about-img" placeholder="URL Gambar Tentang Kami" class="flex-1 w-full bg-obsidian-900 border border-gold-500/30 rounded-lg px-3 py-2 text-xs text-white">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Judul Banner Promo Tengah</label>
+                                <input type="text" id="set-promo-title" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Deskripsi Banner Promo Tengah</label>
+                                <input type="text" id="set-promo-desc" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+
+                        <!-- Pengaturan Metode Pembayaran -->
+                        <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6 space-y-4">
+                            <h3 class="font-serif text-lg font-bold text-gold-400 border-b border-gold-500/20 pb-2">Metode Pembayaran & Instruksi Rekening</h3>
+                            <p class="text-xs text-gray-400">Aktifkan/nonaktifkan metode pembayaran dan sesuaikan nomor rekening/instruksi. Catatan: Untuk Payment Gateway otomatis, sambungkan endpoint API Midtrans/Xendit pada backend Anda.</p>
+                            <div id="admin-payment-settings" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <!-- Diisi dinamis JS -->
+                            </div>
+                        </div>
+
+                        <!-- Pengaturan Footer & Sosial Media -->
+                        <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="md:col-span-2">
+                                <h3 class="font-serif text-lg font-bold text-gold-400 border-b border-gold-500/20 pb-2">Informasi Kontak Footer & Sosial Media (Edit Manual)</h3>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Alamat Lengkap Toko</label>
+                                <input type="text" id="set-address" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Email Resmi Toko</label>
+                                <input type="email" id="set-email" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Jam Operasional</label>
+                                <input type="text" id="set-hours" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Teks Copyright Footer</label>
+                                <input type="text" id="set-copyright" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Link Instagram</label>
+                                <input type="url" id="set-ig" placeholder="https://instagram.com/..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Link TikTok</label>
+                                <input type="url" id="set-tiktok" placeholder="https://tiktok.com/@..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Link Facebook</label>
+                                <input type="url" id="set-fb" placeholder="https://facebook.com/..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Link Shopee / Tokopedia</label>
+                                <input type="url" id="set-marketplace" placeholder="https://shopee.co.id/..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL FORM TAMBAH / EDIT PRODUK (ADMIN)                               -->
+    <!-- ===================================================================== -->
+    <div id="admin-product-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm overflow-y-auto p-4 flex items-center justify-center">
+        <div class="bg-obsidian-900 border border-gold-500/40 rounded-2xl max-w-2xl w-full p-6 shadow-2xl my-8">
+            <div class="flex justify-between items-center pb-3 border-b border-gold-500/20 mb-4">
+                <h3 id="product-form-title" class="font-serif text-xl font-bold text-gold-gradient">Tambah Produk Batik</h3>
+                <button onclick="closeProductFormModal()" class="text-gray-400 hover:text-gold-400"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+
+            <form onsubmit="saveProductForm(event)" class="space-y-4">
+                <input type="hidden" id="prod-id">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Nama Produk *</label>
+                        <input type="text" id="prod-name" required class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Kategori *</label>
+                        <select id="prod-category" required class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white"></select>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Harga Normal (Rp) *</label>
+                        <input type="number" id="prod-price" required min="0" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Harga Diskon (Rp) (Isi 0 jika tidak diskon)</label>
+                        <input type="number" id="prod-discount-price" min="0" value="0" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Stok Tersedia *</label>
+                        <input type="number" id="prod-stock" required min="0" value="10" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Label Produk</label>
+                        <select id="prod-tag" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                            <option value="Terbaru">Terbaru</option>
+                            <option value="Terlaris">Terlaris</option>
+                            <option value="Reguler">Reguler</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Pilihan Ukuran (pisahkan koma)</label>
+                        <input type="text" id="prod-sizes" value="S, M, L, XL, XXL" placeholder="S, M, L, XL atau All Size" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-gray-400 mb-1">Pilihan Warna / Motif (pisahkan koma)</label>
+                        <input type="text" id="prod-colors" value="Hitam Emas, Sogan Klasik" placeholder="Hitam Emas, Navy, Marun" class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2.5 text-sm text-white">
+                    </div>
+                </div>
+
+                <!-- Upload Foto atau URL Gambar -->
+                <div class="p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/25 space-y-2">
+                    <label class="block text-xs text-gold-400 font-semibold">Foto Produk (Unggah dari Perangkat atau Tempel URL Gambar)</label>
+                    <div class="flex flex-col sm:flex-row gap-3 items-center">
+                        <input type="file" id="prod-image-file" accept="image/*" onchange="handleProductImageUpload(event)" class="text-xs text-gray-300 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-gold-500 file:text-black hover:file:bg-gold-400">
+                        <span class="text-xs text-gray-500">atau</span>
+                        <input type="text" id="prod-image-url" placeholder="https://..." class="flex-1 w-full bg-obsidian-900 border border-gold-500/30 rounded-lg px-3 py-2 text-xs text-white">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs text-gray-400 mb-1">Deskripsi Lengkap Produk *</label>
+                    <textarea id="prod-desc" rows="3" required placeholder="Jelaskan bahan katun primisima, proses pembatikan, filosofi motif..." class="w-full bg-obsidian-950 border border-gold-500/30 rounded-xl px-3.5 py-2 text-sm text-white"></textarea>
+                </div>
+
+                <div class="flex justify-end gap-3 pt-2">
+                    <button type="button" onclick="closeProductFormModal()" class="px-5 py-2.5 rounded-xl bg-obsidian-800 text-gray-300 text-sm">Batal</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-gold-gradient text-black font-bold text-sm">Simpan Produk</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LOGIKA JAVASCRIPT LENGKAP & DATABASE LOCALSTORAGE                     -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * ARSITEKTUR DATA & PENYIMPANAN (localStorage + Siap Integrasi Backend API)
+         * Semua perubahan oleh Admin tersimpan secara persisten di browser dan langsung
+         * memperbarui tampilan toko secara real-time.
+         */
+        const STORAGE_KEY = 'galeri_batik_josjis_v1';
+
+        // Data Awal (Default Seed Data)
+        const defaultStoreData = {
+            settings: {
+                brandName: 'GALERI BATIK JOSJIS',
+                brandSubtitle: 'Pekalongan Heritage',
+                logoUrl: '',
+                aboutImage: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80',
+                tagline: 'Pesona Batik Pekalongan, Elegan di Setiap Penampilan.',
+                description: 'Menghadirkan koleksi batik pilihan dengan motif khas Pekalongan, memadukan warisan budaya Nusantara dan gaya fashion modern. Setiap helai kain dan jahitan busana kami dirancang untuk memberikan aura wibawa, kenyamanan maksimal, dan kemewahan berkelas.',
+                whatsappNumber: '083833159930',
+                promoTitle: 'Diskon Eksklusif Koleksi Jlamprang & Buketan',
+                promoDesc: 'Gunakan kode voucher spesial saat checkout untuk mendapatkan potongan harga langsung pada setiap pembelian busana batik premium.',
+                address: 'Jl. Hayam Wuruk No. 88, Kauman, Kota Pekalongan, Jawa Tengah',
+                email: 'admin@galeribatikjosjis.com',
+                hours: 'Senin - Minggu: 08.00 - 21.00 WIB',
+                copyright: '© 2026 GALERI BATIK JOSJIS. Hak Cipta Dilindungi Undang-Undang.',
+                socials: {
+                    instagram: 'https://instagram.com',
+                    tiktok: 'https://tiktok.com',
+                    facebook: 'https://facebook.com',
+                    marketplace: 'https://shopee.co.id'
+                },
+                paymentMethods: [
+                    { id: 'bank', name: 'Transfer Bank', enabled: true, info: 'Bank BCA: 1234567890 a.n. Galeri Batik Josjis / Bank Mandiri: 0987654321' },
+                    { id: 'qris', name: 'QRIS (All E-Wallet)', enabled: true, info: 'Scan QRIS resmi Galeri Batik Josjis (Kode QR dikirimkan admin setelah konfirmasi pesanan).' },
+                    { id: 'cod', name: 'COD (Bayar di Tempat)', enabled: true, info: 'Pembayaran tunai langsung kepada kurir saat paket tiba di alamat Anda.' },
+                    { id: 'gateway', name: 'Payment Gateway (VA/Kartu)', enabled: true, info: 'Link pembayaran otomatis (Virtual Account / Kartu Kredit) akan dibuatkan dan dikirimkan admin via WhatsApp.' }
+                ]
+            },
+            banners: [
+                {
+                    id: 'b1',
+                    subtitle: 'Koleksi Mahakarya Pekalongan',
+                    title: 'Pesona Batik Jlamprang Eksklusif',
+                    desc: 'Perpaduan motif geometris legendaris dengan sentuhan warna hitam dan emas yang berwibawa.',
+                    image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=1600&q=80'
+                },
+                {
+                    id: 'b2',
+                    subtitle: 'Keanggunan Warisan Nusantara',
+                    title: 'Seri Buketan Klasik Modern',
+                    desc: 'Detail flora khas pesisir Pekalongan pada kain katun primisima pilihan.',
+                    image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=80'
+                },
+                {
+                    id: 'b3',
+                    subtitle: 'Busana Pria & Wanita Berkelas',
+                    title: 'Tampil Mewah di Setiap Acara Resmi',
+                    desc: 'Kemeja batik lapis furing halus, sarung batik premium, dan kain panjang eksklusif.',
+                    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80'
+                }
+            ],
+            categories: [
+                { id: 'cat1', name: 'Kemeja Batik', image: 'https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=500&q=80' },
+                { id: 'cat2', name: 'Kain Batik', image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80' },
+                { id: 'cat3', name: 'Sarung Batik', image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=500&q=80' },
+                { id: 'cat4', name: 'Baju Batik', image: 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=500&q=80' },
+                { id: 'cat5', name: 'Fashion Pria', image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=500&q=80' }
+            ],
+            products: [
+                {
+                    id: 'p1',
+                    name: 'Kemeja Batik Jlamprang Gold Executive',
+                    category: 'Kemeja Batik',
+                    price: 385000,
+                    discountPrice: 299000,
+                    stock: 18,
+                    tag: 'Terlaris',
+                    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+                    colors: ['Hitam Emas', 'Sogan Gelap'],
+                    image: 'https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80',
+                    description: 'Kemeja batik pria lengan panjang dengan motif Jlamprang khas Pekalongan. Menggunakan bahan Katun Primisima 40s yang adem, menyerap keringat, dan dilengkapi lapisan furing Hero halus di bagian dalam.'
+                },
+                {
+                    id: 'p2',
+                    name: 'Kain Batik Tulis Buketan Sogan',
+                    category: 'Kain Batik',
+                    price: 550000,
+                    discountPrice: 465000,
+                    stock: 9,
+                    tag: 'Terbaru',
+                    sizes: ['2.4m x 1.15m'],
+                    colors: ['Hitam Buketan', 'Cokelat Sogan'],
+                    image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80',
+                    description: 'Lembaran kain batik motif Buketan Pekalongan dengan detail sulur bunga dan isen-isen rumit. Cocok dijadikan bahan kemeja eksklusif, kebaya, maupun koleksi kain warisan.'
+                },
+                {
+                    id: 'p3',
+                    name: 'Sarung Batik Cap Jlamprang Sultan',
+                    category: 'Sarung Batik',
+                    price: 240000,
+                    discountPrice: 189000,
+                    stock: 25,
+                    tag: 'Terlaris',
+                    sizes: ['Dewasa All Size (220cm x 120cm)'],
+                    colors: ['Hitam Emas', 'Navy Klasik', 'Marun'],
+                    image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80',
+                    description: 'Sarung batik asli Pekalongan dengan proses cap malam tradisional. Bahan katun candi mekar grade A yang tebal, tidak menerawang, dan semakin nyaman setelah dicuci.'
+                },
+                {
+                    id: 'p4',
+                    name: 'Blouse Baju Batik Buketan Sekar',
+                    category: 'Baju Batik',
+                    price: 320000,
+                    discountPrice: 0,
+                    stock: 14,
+                    tag: 'Terbaru',
+                    sizes: ['S', 'M', 'L', 'XL'],
+                    colors: ['Hitam Gold', 'Cream Buketan'],
+                    image: 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=800&q=80',
+                    description: 'Busana batik wanita potongan modern minimalis dengan motif Buketan Pekalongan. Memberikan siluet anggun untuk acara formal, kantor, maupun pesta.'
+                },
+                {
+                    id: 'p5',
+                    name: 'Outer & Vest Batik Fashion Pria Royal',
+                    category: 'Fashion Pria',
+                    price: 420000,
+                    discountPrice: 349000,
+                    stock: 11,
+                    tag: 'Terbaru',
+                    sizes: ['M', 'L', 'XL'],
+                    colors: ['Obsidian Gold'],
+                    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+                    description: 'Outer batik kontemporer pria dengan kombinasi motif Jlamprang geometris. Dirancang khusus untuk pria modern yang ingin tampil beda dengan identitas budaya.'
+                },
+                {
+                    id: 'p6',
+                    name: 'Kemeja Batik Lengan Pendek Parang Jlamprang',
+                    category: 'Kemeja Batik',
+                    price: 295000,
+                    discountPrice: 235000,
+                    stock: 20,
+                    tag: 'Terlaris',
+                    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+                    colors: ['Hitam Emas', 'Abu Tua'],
+                    image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80',
+                    description: 'Kemeja batik lengan pendek dengan jahitan motif nyambung (sanggit) yang presisi. Nyaman dipakai harian maupun pertemuan bisnis.'
+                }
+            ],
+            vouchers: [
+                { id: 'v1', code: 'JOSJIS10', type: 'percent', value: 10 },
+                { id: 'v2', code: 'BATIK50K', type: 'fixed', value: 50000 }
+            ],
+            testimonials: [
+                { id: 't1', name: 'Hendra Wijaya', city: 'Jakarta Selatan', text: 'Kualitas kemeja Jlamprang-nya luar biasa mewah! Furingnya adem dan motifnya presisi banget.' },
+                { id: 't2', name: 'Rina Kusumawardani', city: 'Surabaya', text: 'Kain batik Buketan yang saya pesan warnanya pekat dan elegan. Pengiriman cepat dan admin sangat ramah.' },
+                { id: 't3', name: 'Ahmad Fauzi', city: 'Bandung', text: 'Sarung batik Josjis bahannya tebal dan jatuh saat dipakai. Pasti langganan untuk koleksi lebaran nanti.' }
+            ],
+            orders: [
+                {
+                    id: 'ORD-2026001',
+                    date: '08 Des 2026, 14:20',
+                    customerName: 'Budi Santoso',
+                    customerPhone: '081298765432',
+                    customerAddress: 'Jl. Merdeka No. 45, Bandung',
+                    items: [
+                        { name: 'Kemeja Batik Jlamprang Gold Executive', variant: 'L / Hitam Emas', qty: 1, price: 299000 }
+                    ],
+                    shippingMethod: 'JNE Reguler',
+                    shippingCost: 20000,
+                    discount: 0,
+                    total: 319000,
+                    paymentMethod: 'Transfer Bank',
+                    status: 'Selesai'
+                }
+            ]
+        };
+
+        // State Aplikasi
+        let storeData = loadStoreData();
+        let cart = JSON.parse(localStorage.getItem('josjis_cart') || '[]');
+        let activeCategory = 'Semua';
+        let activeTag = 'Semua';
+        let searchQuery = '';
+        let appliedVoucher = null;
+        let currentSlideIndex = 0;
+        let slideInterval = null;
+        let isAdminAuthenticated = sessionStorage.getItem('josjis_admin_auth') === 'true';
+
+        // Muat data dari localStorage atau inisialisasi awal
+        function loadStoreData() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) {
+                try {
+                    return JSON.parse(saved);
+                } catch (e) {
+                    console.error('Gagal membaca localStorage, menggunakan data default.', e);
+                }
+            }
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultStoreData));
+            return JSON.parse(JSON.stringify(defaultStoreData));
+        }
+
+        function saveStoreData() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(storeData));
+            renderAllStorefront();
+        }
+
+        function saveCart() {
+            localStorage.setItem('josjis_cart', JSON.stringify(cart));
+            updateCartBadge();
+        }
+
+        // Format Rupiah
+        function formatRupiah(angka) {
+            return 'Rp ' + Number(angka || 0).toLocaleString('id-ID');
+        }
+
+        // Notifikasi Toast Elegan (Pengganti alert())
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const borderClass = type === 'error' ? 'border-red-500 text-red-200' : 'border-gold-400 text-gold-200';
+            const iconClass = type === 'error' ? 'fa-circle-exclamation text-red-400' : 'fa-circle-check text-gold-400';
+
+            toast.className = `pointer-events-auto bg-obsidian-900/95 backdrop-blur-md border ${borderClass} px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm transition-all duration-300 transform translate-y-0`;
+            toast.innerHTML = `<i class="fa-solid ${iconClass} text-base"></i><span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(-10px)';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        // =====================================================================
+        // RENDER HALAMAN TOKO (STOREFRONT)
+        // =====================================================================
+        function renderAllStorefront() {
+            renderBrandAndFooter();
+            renderHeroSlider();
+            renderCategories();
+            renderVouchersBanner();
+            applyFilters();
+            renderTestimonials();
+            updateCartBadge();
+        }
+
+        function renderBrandAndFooter() {
+            const s = storeData.settings;
+            document.getElementById('nav-brand-name').textContent = s.brandName;
+            document.getElementById('nav-brand-subtitle').textContent = s.brandSubtitle || 'Pekalongan Heritage';
+
+            const logoContainer = document.getElementById('nav-logo-container');
+            if (s.logoUrl && s.logoUrl.trim() !== '') {
+                logoContainer.innerHTML = `<img src="${s.logoUrl}" alt="${s.brandName}" class="w-full h-full object-cover">`;
+            } else {
+                logoContainer.innerHTML = `
+                    <svg class="w-7 h-7 text-gold-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="32,4 38,24 58,32 38,40 32,60 26,40 6,32 26,24" fill="rgba(212,163,54,0.15)"/>
+                        <circle cx="32" cy="32" r="10"/>
+                        <circle cx="32" cy="32" r="3" fill="currentColor"/>
+                    </svg>
+                `;
+            }
+
+            document.getElementById('topbar-tagline').innerHTML = `<i class="fa-solid fa-crown mr-1.5 text-gold-400"></i> ${s.tagline}`;
+            document.getElementById('about-title').textContent = s.brandName;
+            document.getElementById('about-description').textContent = s.description;
+            if (s.aboutImage) {
+                document.getElementById('about-image').src = s.aboutImage;
+            }
+            document.getElementById('promo-banner-title').textContent = s.promoTitle;
+            document.getElementById('promo-banner-desc').textContent = s.promoDesc;
+
+            // Teks Bergerak (Marquee) Banner Utama
+            const marqueeEl = document.getElementById('hero-marquee-track');
+            if (marqueeEl) {
+                const marqueeItems = [
+                    `<span class="mx-6 flex items-center gap-2"><i class="fa-solid fa-crown text-gold-400"></i> <strong>${s.brandName}</strong> &mdash; ${s.tagline}</span>`,
+                    `<span class="mx-6 flex items-center gap-2"><i class="fa-solid fa-star-of-life text-gold-400"></i> Motif Asli Pekalongan: Jlamprang &amp; Buketan Eksklusif</span>`,
+                    `<span class="mx-6 flex items-center gap-2"><i class="fa-solid fa-ticket text-gold-400"></i> Gunakan Kode Voucher <strong>JOSJIS10</strong> untuk Diskon Spesial</span>`,
+                    `<span class="mx-6 flex items-center gap-2"><i class="fa-brands fa-whatsapp text-emerald-400"></i> Konsultasi &amp; Pemesanan Cepat: <strong>${s.whatsappNumber}</strong></span>`
+                ].join('');
+                marqueeEl.innerHTML = marqueeItems + marqueeItems;
+            }
+
+            // Footer
+            document.getElementById('footer-brand-name').textContent = s.brandName;
+            document.getElementById('footer-tagline').textContent = `"${s.tagline}"`;
+            document.getElementById('footer-desc').textContent = s.description;
+            document.getElementById('footer-address').textContent = s.address;
+            document.getElementById('footer-wa-display').textContent = s.whatsappNumber;
+            document.getElementById('footer-email').textContent = s.email;
+            document.getElementById('footer-hours').textContent = s.hours;
+            document.getElementById('footer-copyright').textContent = s.copyright;
+
+            const socialsContainer = document.getElementById('footer-socials');
+            const socialLinks = [
+                { url: s.socials.instagram, icon: 'fa-brands fa-instagram', label: 'Instagram' },
+                { url: s.socials.tiktok, icon: 'fa-brands fa-tiktok', label: 'TikTok' },
+                { url: s.socials.facebook, icon: 'fa-brands fa-facebook-f', label: 'Facebook' },
+                { url: s.socials.marketplace, icon: 'fa-solid fa-store', label: 'Marketplace' }
+            ].filter(item => item.url && item.url.trim() !== '');
+
+            socialsContainer.innerHTML = socialLinks.map(item => `
+                <a href="${item.url}" target="_blank" rel="noopener noreferrer" aria-label="${item.label}" class="w-9 h-9 rounded-full bg-obsidian-950 border border-gold-500/30 hover:border-gold-400 hover:bg-gold-500 hover:text-black text-gold-300 flex items-center justify-center transition">
+                    <i class="${item.icon}"></i>
+                </a>
+            `).join('');
+        }
+
+        function renderHeroSlider() {
+            const slides = storeData.banners;
+            const container = document.getElementById('hero-slides-container');
+            const dotsContainer = document.getElementById('hero-dots');
+            if (!slides || !slides.length) return;
+
+            if (currentSlideIndex >= slides.length) currentSlideIndex = 0;
+
+            container.innerHTML = slides.map((slide, idx) => `
+                <div class="absolute inset-0 transition-opacity duration-700 ${idx === currentSlideIndex ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'}">
+                    <img src="${slide.image}" onerror="this.src='https://placehold.co/1600x800/0d0d0d/d4a336?text=Galeri+Batik+Josjis'" alt="${slide.title}" class="w-full h-full object-cover animate-kenburns img-hd-render opacity-60">
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent"></div>
+                    <div class="absolute inset-0 max-w-7xl mx-auto px-6 sm:px-12 flex flex-col justify-center items-start">
+                        <span class="px-3.5 py-1 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 text-xs uppercase tracking-[0.2em] font-semibold mb-4">
+                            ${slide.subtitle}
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-white max-w-2xl leading-tight">
+                            ${slide.title}
+                        </h2>
+                        <p class="text-gray-300 text-sm sm:text-lg max-w-xl mt-4 leading-relaxed">
+                            ${slide.desc}
+                        </p>
+                        <div class="mt-8 flex flex-wrap gap-3">
+                            <a href="#katalog" class="px-6 py-3.5 rounded-xl bg-gold-gradient text-black font-bold text-sm shadow-xl transition">
+                                Jelajahi Koleksi
+                            </a>
+                            <button onclick="openWhatsAppConsultation()" class="px-6 py-3.5 rounded-xl bg-obsidian-950/80 border border-gold-400/50 text-gold-300 hover:bg-obsidian-900 font-semibold text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1.5"></i> Konsultasi Admin
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            dotsContainer.innerHTML = slides.map((_, idx) => `
+                <button onclick="goToSlide(${idx})" class="h-2.5 rounded-full transition-all ${idx === currentSlideIndex ? 'w-8 bg-gold-400' : 'w-2.5 bg-white/40 hover:bg-white/70'}" aria-label="Slide ${idx + 1}"></button>
+            `).join('');
+
+            if (slideInterval) clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 6000);
+        }
+
+        function nextSlide() {
+            currentSlideIndex = (currentSlideIndex + 1) % storeData.banners.length;
+            renderHeroSlider();
+        }
+        function prevSlide() {
+            currentSlideIndex = (currentSlideIndex - 1 + storeData.banners.length) % storeData.banners.length;
+            renderHeroSlider();
+        }
+        function goToSlide(idx) {
+            currentSlideIndex = idx;
+            renderHeroSlider();
+        }
+
+        // Render Kategori di Navbar, Kartu Unggulan, Pill Katalog, dan Footer
+        function renderCategories() {
+            const cats = storeData.categories;
+
+            // Dropdown Navbar & Mobile
+            document.getElementById('nav-category-dropdown').innerHTML = cats.map(c => `
+                <a href="#katalog" onclick="filterByCategory('${c.name}')" class="block px-4 py-2 text-sm text-gray-300 hover:bg-obsidian-800 hover:text-gold-400 transition">${c.name}</a>
+            `).join('');
+
+            document.getElementById('mobile-category-list').innerHTML = cats.map(c => `
+                <a href="#katalog" onclick="toggleMobileMenu(); filterByCategory('${c.name}');" class="text-xs py-1.5 px-2.5 rounded-lg bg-obsidian-950 text-gray-300 hover:text-gold-400">${c.name}</a>
+            `).join('');
+
+            // Kartu Kategori Unggulan
+            const categoryCardsGrid = document.getElementById('category-cards-grid');
+            if (categoryCardsGrid) {
+                categoryCardsGrid.innerHTML = cats.map(c => `
+                    <a href="#katalog" onclick="filterByCategory('${c.name}')" class="group relative h-44 sm:h-52 rounded-2xl overflow-hidden border border-gold-500/30 hover:border-gold-400 transition shadow-lg">
+                        <img src="${c.image || 'https://placehold.co/500x500/161616/d4a336?text=' + encodeURIComponent(c.name)}" onerror="this.src='https://placehold.co/500x500/161616/d4a336?text=Batik'" alt="${c.name}" class="w-full h-full object-cover img-hd-render group-hover:scale-110 transition duration-700 opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="font-serif text-base sm:text-lg font-bold text-white group-hover:text-gold-300 transition">${c.name}</h3>
+                            <span class="text-[11px] text-gold-400 flex items-center gap-1 mt-0.5">Lihat Koleksi <i class="fa-solid fa-arrow-right text-[9px]"></i></span>
+                        </div>
+                    </a>
+                `).join('');
+            }
+
+            // Pill Filter Katalog
+            const allPills = [{ name: 'Semua' }, ...cats];
+            document.getElementById('category-pills').innerHTML = allPills.map(c => `
+                <button onclick="filterByCategory('${c.name}')" class="px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition ${activeCategory === c.name ? 'bg-gold-500 text-black' : 'bg-obsidian-900 border border-gold-500/25 text-gray-300 hover:border-gold-400'}">
+                    ${c.name}
+                </button>
+            `).join('');
+
+            // Footer Kategori
+            document.getElementById('footer-categories').innerHTML = cats.map(c => `
+                <li><a href="#katalog" onclick="filterByCategory('${c.name}')" class="hover:text-gold-400 transition">${c.name}</a></li>
+            `).join('');
+        }
+
+        function renderVouchersBanner() {
+            const container = document.getElementById('active-vouchers-list');
+            container.innerHTML = storeData.vouchers.map(v => `
+                <div onclick="copyVoucherCode('${v.code}')" class="cursor-pointer bg-obsidian-950/90 border border-dashed border-gold-400 px-4 py-3 rounded-xl text-center hover:bg-obsidian-800 transition" title="Klik untuk salin kode">
+                    <span class="block text-[10px] uppercase tracking-wider text-gray-400">Kode Promo</span>
+                    <span class="font-mono font-bold text-gold-400 text-base">${v.code}</span>
+                    <span class="block text-xs text-emerald-400 mt-0.5">Hemat ${v.type === 'percent' ? v.value + '%' : formatRupiah(v.value)}</span>
+                </div>
+            `).join('');
+        }
+
+        function copyVoucherCode(code) {
+            const tempInput = document.createElement('input');
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`Kode voucher "${code}" berhasil disalin!`);
+        }
+
+        // Filter & Render Produk
+        function filterByCategory(catName) {
+            activeCategory = catName;
+            renderCategories();
+            applyFilters();
+        }
+
+        function filterByTag(tagName) {
+            activeTag = tagName;
+            document.querySelectorAll('.tag-filter-btn').forEach(btn => {
+                if (btn.dataset.tag === tagName) {
+                    btn.className = 'tag-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-gold-500 text-black transition';
+                } else {
+                    btn.className = 'tag-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-obsidian-900 border border-gold-500/30 text-gray-300 hover:border-gold-400 transition';
+                }
+            });
+            applyFilters();
+        }
+
+        function handleSearch(val) {
+            searchQuery = val.trim().toLowerCase();
+            applyFilters();
+        }
+
+        function resetFilters() {
+            activeCategory = 'Semua';
+            activeTag = 'Semua';
+            searchQuery = '';
+            document.getElementById('desktop-search').value = '';
+            document.getElementById('mobile-search').value = '';
+            renderCategories();
+            filterByTag('Semua');
+        }
+
+        function applyFilters() {
+            const sortBy = document.getElementById('sort-select').value;
+            let filtered = storeData.products.filter(p => {
+                const matchCat = activeCategory === 'Semua' || p.category === activeCategory;
+                const matchTag = activeTag === 'Semua' || p.tag === activeTag;
+                const matchSearch = !searchQuery || 
+                    p.name.toLowerCase().includes(searchQuery) || 
+                    p.category.toLowerCase().includes(searchQuery) || 
+                    p.description.toLowerCase().includes(searchQuery);
+                return matchCat && matchTag && matchSearch;
+            });
+
+            if (sortBy === 'price-asc') {
+                filtered.sort((a, b) => (a.discountPrice || a.price) - (b.discountPrice || b.price));
+            } else if (sortBy === 'price-desc') {
+                filtered.sort((a, b) => (b.discountPrice || b.price) - (a.discountPrice || a.price));
+            }
+
+            const heading = document.getElementById('catalog-heading');
+            heading.textContent = activeCategory !== 'Semua' ? `Kategori: ${activeCategory}` : (activeTag !== 'Semua' ? `Koleksi ${activeTag}` : 'Koleksi Batik Pilihan');
+
+            const grid = document.getElementById('products-grid');
+            const emptyState = document.getElementById('empty-products');
+
+            if (!filtered.length) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(p => {
+                const hasDiscount = p.discountPrice && p.discountPrice > 0 && p.discountPrice < p.price;
+                const finalPrice = hasDiscount ? p.discountPrice : p.price;
+                const discountPercent = hasDiscount ? Math.round(((p.price - p.discountPrice) / p.price) * 100) : 0;
+
+                return `
+                <div class="group bg-obsidian-900 border border-gold-500/25 hover:border-gold-400/70 rounded-2xl overflow-hidden flex flex-col justify-between transition duration-300 shadow-lg hover:shadow-gold-500/10">
+                    <div>
+                        <!-- Foto Produk & Label -->
+                        <div class="relative aspect-[4/5] overflow-hidden bg-obsidian-950 cursor-pointer" onclick="openProductDetail('${p.id}')">
+                            <img src="${p.image}" onerror="this.src='https://placehold.co/600x750/161616/d4a336?text=Batik+Josjis'" alt="${p.name}" class="w-full h-full object-cover img-hd-render group-hover:scale-105 transition duration-700">
+                            
+                            <!-- Badge Label (Terbaru / Terlaris / Diskon) -->
+                            <div class="absolute top-3 left-3 flex flex-col gap-1.5">
+                                ${p.tag && p.tag !== 'Reguler' ? `
+                                    <span class="px-2.5 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider ${p.tag === 'Terlaris' ? 'bg-amber-500 text-black' : 'bg-obsidian-950/90 border border-gold-400 text-gold-300'}">
+                                        ${p.tag}
+                                    </span>
+                                ` : ''}
+                                ${hasDiscount ? `
+                                    <span class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-red-600 text-white">
+                                        -${discountPercent}%
+                                    </span>
+                                ` : ''}
+                            </div>
+
+                            <!-- Info Stok -->
+                            <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-sm text-[11px] text-gray-200 border border-white/10">
+                                Stok: <span class="${p.stock > 0 ? 'text-emerald-400 font-semibold' : 'text-red-400 font-semibold'}">${p.stock}</span>
+                            </div>
+                        </div>
+
+                        <!-- Informasi Produk -->
+                        <div class="p-4">
+                            <span class="text-[11px] uppercase tracking-wider text-gold-400">${p.category}</span>
+                            <h3 onclick="openProductDetail('${p.id}')" class="font-serif text-base font-bold text-white hover:text-gold-300 cursor-pointer mt-1 line-clamp-2">
+                                ${p.name}
+                            </h3>
+                            <p class="text-xs text-gray-400 mt-1.5 line-clamp-2">${p.description}</p>
+                        </div>
+                    </div>
+
+                    <!-- Harga & Tombol Aksi -->
+                    <div class="p-4 pt-0 space-y-3">
+                        <div>
+                            ${hasDiscount ? `<span class="block text-xs text-gray-500 line-through">${formatRupiah(p.price)}</span>` : ''}
+                            <span class="text-lg font-bold text-gold-400">${formatRupiah(finalPrice)}</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="openProductDetail('${p.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-obsidian-800 border border-gold-500/30 hover:border-gold-400 text-gray-200 text-xs font-semibold transition">
+                                Detail
+                            </button>
+                            <button onclick="quickAddToCart('${p.id}')" ${p.stock <= 0 ? 'disabled' : ''} class="flex-1 py-2.5 px-3 rounded-xl bg-gold-gradient disabled:opacity-40 text-black text-xs font-bold transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-cart-plus"></i> ${p.stock > 0 ? 'Keranjang' : 'Habis'}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function renderTestimonials() {
+            const container = document.getElementById('testimonials-grid');
+            container.innerHTML = storeData.testimonials.map(t => `
+                <div class="bg-obsidian-900 border border-gold-500/25 rounded-2xl p-6 space-y-4">
+                    <div class="flex text-gold-400 text-xs gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 text-sm italic leading-relaxed">"${t.text}"</p>
+                    <div class="pt-2 border-t border-gray-800 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 flex items-center justify-center font-serif font-bold text-sm">
+                            ${t.name.charAt(0)}
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">${t.name}</h4>
+                            <span class="text-xs text-gray-400">${t.city}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // =====================================================================
+        // MODAL DETAIL PRODUK & REKOMENDASI
+        // =====================================================================
+        function openProductDetail(productId) {
+            const p = storeData.products.find(item => item.id === productId);
+            if (!p) return;
+
+            const hasDiscount = p.discountPrice && p.discountPrice > 0 && p.discountPrice < p.price;
+            const finalPrice = hasDiscount ? p.discountPrice : p.price;
+
+            // Rekomendasi produk lain (kategori sama atau acak)
+            const recommendations = storeData.products.filter(item => item.id !== p.id).slice(0, 3);
+
+            const content = document.getElementById('product-detail-content');
+            content.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="rounded-2xl overflow-hidden border border-gold-500/30 bg-obsidian-950">
+                        <img src="${p.image}" onerror="this.src='https://placehold.co/600x750/161616/d4a336?text=Batik+Josjis'" alt="${p.name}" class="w-full h-full max-h-[450px] object-cover">
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs uppercase tracking-wider text-gold-400 font-semibold">${p.category}</span>
+                            ${p.tag !== 'Reguler' ? `<span class="px-2 py-0.5 rounded bg-gold-500/20 text-gold-300 text-[10px] font-bold">${p.tag}</span>` : ''}
+                        </div>
+                        <h2 class="font-serif text-2xl font-bold text-white">${p.name}</h2>
+                        
+                        <div>
+                            ${hasDiscount ? `<span class="text-sm text-gray-500 line-through mr-2">${formatRupiah(p.price)}</span>` : ''}
+                            <span class="text-2xl font-bold text-gold-400">${formatRupiah(finalPrice)}</span>
+                        </div>
+
+                        <p class="text-sm text-gray-300 leading-relaxed">${p.description}</p>
+
+                        <!-- Pilihan Ukuran -->
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Pilih Ukuran</label>
+                            <div class="flex flex-wrap gap-2" id="detail-size-options">
+                                ${p.sizes.map((s, idx) => `
+                                    <button type="button" onclick="selectVariantOption('size', '${s}', this)" class="size-opt px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${idx === 0 ? 'bg-gold-500 text-black border-gold-500' : 'bg-obsidian-950 text-gray-300 border-gold-500/30'}">
+                                        ${s}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Pilihan Warna / Variasi -->
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Pilih Warna / Variasi</label>
+                            <div class="flex flex-wrap gap-2" id="detail-color-options">
+                                ${p.colors.map((c, idx) => `
+                                    <button type="button" onclick="selectVariantOption('color', '${c}', this)" class="color-opt px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${idx === 0 ? 'bg-gold-500 text-black border-gold-500' : 'bg-obsidian-950 text-gray-300 border-gold-500/30'}">
+                                        ${c}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Stok & Jumlah -->
+                        <div class="flex items-center gap-4 pt-2">
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Jumlah</label>
+                                <input type="number" id="detail-qty" value="1" min="1" max="${p.stock}" class="w-20 bg-obsidian-950 border border-gold-500/30 rounded-xl px-3 py-2 text-sm text-white text-center">
+                            </div>
+                            <div class="text-xs text-gray-400 pt-4">
+                                Sisa Stok: <span class="text-emerald-400 font-bold">${p.stock} pcs</span>
+                            </div>
+                        </div>
+
+                        <!-- Tombol Aksi -->
+                        <div class="pt-3 flex flex-col sm:flex-row gap-3">
+                            <button onclick="addDetailProductToCart('${p.id}')" ${p.stock <= 0 ? 'disabled' : ''} class="flex-1 py-3.5 px-5 rounded-xl bg-gold-gradient disabled:opacity-40 text-black font-bold text-sm flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-bag-shopping"></i> Tambah ke Keranjang
+                            </button>
+                            <button onclick="consultProductWA('${p.name}')" class="py-3.5 px-5 rounded-xl bg-obsidian-950 border border-[#25D366]/60 text-[#25D366] hover:bg-[#25D366]/10 font-semibold text-sm flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> Tanya Produk
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rekomendasi Produk Lainnya -->
+                <div class="mt-8 pt-6 border-t border-gold-500/20">
+                    <h4 class="font-serif text-base font-bold text-gold-400 mb-4">Rekomendasi Koleksi Lainnya</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        ${recommendations.map(rec => `
+                            <div onclick="openProductDetail('${rec.id}')" class="cursor-pointer bg-obsidian-950 border border-gold-500/20 hover:border-gold-400 rounded-xl p-3 flex items-center gap-3 transition">
+                                <img src="${rec.image}" class="w-14 h-16 rounded-lg object-cover">
+                                <div>
+                                    <h5 class="text-xs font-semibold text-white line-clamp-1">${rec.name}</h5>
+                                    <span class="text-xs text-gold-400 font-bold block mt-1">${formatRupiah(rec.discountPrice || rec.price)}</span>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            window.selectedDetailSize = p.sizes[0] || 'Standard';
+            window.selectedDetailColor = p.colors[0] || 'Default';
+            document.getElementById('product-detail-modal').classList.remove('hidden');
+        }
+
+        function selectVariantOption(type, value, btnEl) {
+            if (type === 'size') {
+                window.selectedDetailSize = value;
+                document.querySelectorAll('.size-opt').forEach(b => b.className = 'size-opt px-3.5 py-2 rounded-xl text-xs font-semibold border transition bg-obsidian-950 text-gray-300 border-gold-500/30');
+            } else {
+                window.selectedDetailColor = value;
+                document.querySelectorAll('.color-opt').forEach(b => b.className = 'color-opt px-3.5 py-2 rounded-xl text-xs font-semibold border transition bg-obsidian-950 text-gray-300 border-gold-500/30');
+            }
+            btnEl.className = `${type}-opt px-3.5 py-2 rounded-xl text-xs font-semibold border transition bg-gold-500 text-black border-gold-500`;
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-detail-modal').classList.add('hidden');
+        }
+
+        // =====================================================================
+        // KERANJANG BELANJA & CHECKOUT WHATSAPP
+        // =====================================================================
+        function quickAddToCart(productId) {
+            const p = storeData.products.find(item => item.id === productId);
+            if (!p || p.stock <= 0) return;
+            addToCart(p, p.sizes[0] || 'Standard', p.colors[0] || 'Default', 1);
+        }
+
+        function addDetailProductToCart(productId) {
+            const p = storeData.products.find(item => item.id === productId);
+            if (!p || p.stock <= 0) return;
+            const qty = parseInt(document.getElementById('detail-qty').value) || 1;
+            addToCart(p, window.selectedDetailSize, window.selectedDetailColor, qty);
+            closeProductModal();
+        }
+
+        function addToCart(product, size, color, qty) {
+            const finalPrice = (product.discountPrice && product.discountPrice > 0) ? product.discountPrice : product.price;
+            const variantKey = `${product.id}_${size}_${color}`;
+            const existing = cart.find(item => item.variantKey === variantKey);
+
+            if (existing) {
+                if (existing.qty + qty > product.stock) {
+                    showToast(`Stok maksimal tersisa ${product.stock} pcs`, 'error');
+                    return;
+                }
+                existing.qty += qty;
+            } else {
+                cart.push({
+                    variantKey,
+                    productId: product.id,
+                    name: product.name,
+                    image: product.image,
+                    size,
+                    color,
+                    price: finalPrice,
+                    qty: Math.min(qty, product.stock)
+                });
+            }
+
+            saveCart();
+            showToast(`"${product.name}" ditambahkan ke keranjang!`);
+        }
+
+        function updateCartBadge() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cart-badge').textContent = totalItems;
+        }
+
+        function openCartDrawer() {
+            renderCartDrawer();
+            document.getElementById('cart-drawer').classList.remove('hidden');
+        }
+
+        function closeCartDrawer() {
+            document.getElementById('cart-drawer').classList.add('hidden');
+        }
+
+        function renderCartDrawer() {
+            const container = document.getElementById('cart-items-container');
+            const checkoutSection = document.getElementById('checkout-form-section');
+            const cartFooter = document.getElementById('cart-footer');
+
+            if (!cart.length) {
+                container.innerHTML = `
+                    <div class="text-center py-10 bg-obsidian-950 rounded-xl border border-gold-500/20">
+                        <i class="fa-solid fa-bag-shopping text-3xl text-gray-600 mb-2"></i>
+                        <p class="text-sm text-gray-400">Keranjang belanja Anda masih kosong.</p>
+                    </div>
+                `;
+                checkoutSection.classList.add('hidden');
+                cartFooter.classList.add('hidden');
+                return;
+            }
+
+            checkoutSection.classList.remove('hidden');
+            cartFooter.classList.remove('hidden');
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-3 bg-obsidian-950 border border-gold-500/20 p-3 rounded-xl">
+                    <img src="${item.image}" class="w-16 h-20 rounded-lg object-cover shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h5 class="text-xs sm:text-sm font-semibold text-white truncate">${item.name}</h5>
+                        <p class="text-[11px] text-gray-400 mt-0.5">${item.size} &bull; ${item.color}</p>
+                        <p class="text-xs font-bold text-gold-400 mt-1">${formatRupiah(item.price)}</p>
+                        
+                        <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center border border-gold-500/30 rounded-lg overflow-hidden">
+                                <button onclick="changeCartQty(${idx}, -1)" class="px-2.5 py-1 bg-obsidian-800 text-xs hover:bg-gold-500 hover:text-black">-</button>
+                                <span class="px-3 py-1 text-xs font-semibold">${item.qty}</span>
+                                <button onclick="changeCartQty(${idx}, 1)" class="px-2.5 py-1 bg-obsidian-800 text-xs hover:bg-gold-500 hover:text-black">+</button>
+                            </div>
+                            <button onclick="removeCartItem(${idx})" class="text-xs text-red-400 hover:text-red-300">
+                                <i class="fa-solid fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Render opsi metode pembayaran yang aktif dari pengaturan Admin
+            const activePayments = storeData.settings.paymentMethods.filter(m => m.enabled);
+            const payContainer = document.getElementById('checkout-payment-options');
+            payContainer.innerHTML = activePayments.map((m, i) => `
+                <label class="cursor-pointer">
+                    <input type="radio" name="payment_method" value="${m.id}" ${i === 0 ? 'checked' : ''} onchange="updatePaymentInstruction()" class="peer hidden">
+                    <div class="p-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 peer-checked:border-gold-400 peer-checked:bg-gold-500/15 text-xs font-semibold text-center text-gray-200 transition">
+                        ${m.name}
+                    </div>
+                </label>
+            `).join('');
+
+            updatePaymentInstruction();
+            updateCartSummary();
+        }
+
+        function updatePaymentInstruction() {
+            const selectedRadio = document.querySelector('input[name="payment_method"]:checked');
+            const box = document.getElementById('payment-instruction-box');
+            if (!selectedRadio) {
+                box.textContent = 'Silakan hubungi admin untuk informasi pembayaran.';
+                return;
+            }
+            const method = storeData.settings.paymentMethods.find(m => m.id === selectedRadio.value);
+            box.innerHTML = `<strong class="text-gold-400 block mb-1">${method.name}:</strong>${method.info}`;
+        }
+
+        function changeCartQty(idx, delta) {
+            const item = cart[idx];
+            const product = storeData.products.find(p => p.id === item.productId);
+            const newQty = item.qty + delta;
+
+            if (newQty <= 0) {
+                cart.splice(idx, 1);
+            } else if (product && newQty > product.stock) {
+                showToast(`Stok tersedia hanya ${product.stock} pcs`, 'error');
+                return;
+            } else {
+                item.qty = newQty;
+            }
+            saveCart();
+            renderCartDrawer();
+        }
+
+        function removeCartItem(idx) {
+            cart.splice(idx, 1);
+            saveCart();
+            renderCartDrawer();
+        }
+
+        function applyVoucher() {
+            const code = document.getElementById('voucher-input').value.trim().toUpperCase();
+            const statusEl = document.getElementById('voucher-status');
+            const found = storeData.vouchers.find(v => v.code === code);
+
+            if (!found) {
+                appliedVoucher = null;
+                statusEl.className = 'text-xs mt-1.5 text-red-400';
+                statusEl.textContent = 'Kode voucher tidak valid atau sudah berakhir.';
+            } else {
+                appliedVoucher = found;
+                statusEl.className = 'text-xs mt-1.5 text-emerald-400';
+                statusEl.textContent = `Voucher "${found.code}" aktif! Potongan ${found.type === 'percent' ? found.value + '%' : formatRupiah(found.value)}.`;
+            }
+            updateCartSummary();
+        }
+
+        function updateCartSummary() {
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const shippingVal = document.getElementById('shipping-method').value.split('|');
+            const shippingCost = parseInt(shippingVal[1]) || 0;
+
+            let discount = 0;
+            if (appliedVoucher) {
+                discount = appliedVoucher.type === 'percent' 
+                    ? Math.round(subtotal * (appliedVoucher.value / 100)) 
+                    : appliedVoucher.value;
+                discount = Math.min(discount, subtotal);
+            }
+
+            const total = Math.max(0, subtotal - discount + shippingCost);
+
+            document.getElementById('summary-subtotal').textContent = formatRupiah(subtotal);
+            document.getElementById('summary-shipping').textContent = shippingCost === 0 ? 'Gratis' : formatRupiah(shippingCost);
+            document.getElementById('summary-total').textContent = formatRupiah(total);
+
+            const discRow = document.getElementById('summary-discount-row');
+            if (discount > 0) {
+                discRow.classList.remove('hidden');
+                document.getElementById('summary-discount').textContent = `- ${formatRupiah(discount)}`;
+            } else {
+                discRow.classList.add('hidden');
+            }
+
+            return { subtotal, discount, shippingName: shippingVal[0], shippingCost, total };
+        }
+
+        // Format Nomor WA ke 62...
+        function formatWANumber(raw) {
+            let clean = raw.replace(/\D/g, '');
+            if (clean.startsWith('0')) clean = '62' + clean.slice(1);
+            return clean;
+        }
+
+        function openWhatsAppConsultation() {
+            const wa = formatWANumber(storeData.settings.whatsappNumber);
+            const text = encodeURIComponent(`Halo Admin *${storeData.settings.brandName}*, saya ingin berkonsultasi mengenai koleksi batik Pekalongan.`);
+            window.open(`https://wa.me/${wa}?text=${text}`, '_blank');
+        }
+
+        function consultProductWA(productName) {
+            const wa = formatWANumber(storeData.settings.whatsappNumber);
+            const text = encodeURIComponent(`Halo Admin *${storeData.settings.brandName}*, saya tertarik dengan produk *${productName}*. Apakah stok dan ukurannya masih tersedia?`);
+            window.open(`https://wa.me/${wa}?text=${text}`, '_blank');
+        }
+
+        function processCheckout() {
+            const custName = document.getElementById('cust-name').value.trim();
+            const custPhone = document.getElementById('cust-phone').value.trim();
+            const custAddress = document.getElementById('cust-address').value.trim();
+
+            if (!custName || !custPhone || !custAddress) {
+                showToast('Mohon lengkapi Nama, Nomor HP, dan Alamat pengiriman!', 'error');
+                return;
+            }
+
+            const selectedPayRadio = document.querySelector('input[name="payment_method"]:checked');
+            const payMethodObj = selectedPayRadio 
+                ? storeData.settings.paymentMethods.find(m => m.id === selectedPayRadio.value) 
+                : { name: 'Konfirmasi Admin' };
+
+            const summary = updateCartSummary();
+            const orderId = 'ORD-' + Date.now().toString().slice(-6);
+            const nowStr = new Date().toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+            // Catat pesanan ke Riwayat & Dashboard Admin + Kurangi Stok Produk
+            const newOrder = {
+                id: orderId,
+                date: nowStr,
+                customerName: custName,
+                customerPhone: custPhone,
+                customerAddress: custAddress,
+                items: cart.map(item => ({
+                    name: item.name,
+                    variant: `${item.size} / ${item.color}`,
+                    qty: item.qty,
+                    price: item.price
+                })),
+                shippingMethod: summary.shippingName,
+                shippingCost: summary.shippingCost,
+                discount: summary.discount,
+                total: summary.total,
+                paymentMethod: payMethodObj.name,
+                status: 'Menunggu Konfirmasi'
+            };
+
+            // Kurangi stok
+            cart.forEach(cItem => {
+                const prod = storeData.products.find(p => p.id === cItem.productId);
+                if (prod) prod.stock = Math.max(0, prod.stock - cItem.qty);
+            });
+
+            storeData.orders.unshift(newOrder);
+            saveStoreData();
+
+            // Format Pesan WhatsApp Otomatis
+            const itemLines = cart.map((item, idx) => 
+                `${idx + 1}. *${item.name}*\n   Varian: ${item.size} | ${item.color}\n   Jumlah: ${item.qty} x ${formatRupiah(item.price)} = ${formatRupiah(item.qty * item.price)}`
+            ).join('\n');
+
+            const waMessage = 
+`Halo Admin *${storeData.settings.brandName}*, saya ingin memesan produk berikut:
+
+*ID Pesanan:* ${orderId}
+*Detail Pesanan:*
+${itemLines}
+
+*Subtotal:* ${formatRupiah(summary.subtotal)}
+*Diskon:* -${formatRupiah(summary.discount)}
+*Pengiriman:* ${summary.shippingName} (${formatRupiah(summary.shippingCost)})
+*Total Pembayaran:* *${formatRupiah(summary.total)}*
+*Metode Pembayaran:* ${payMethodObj.name}
+
+*Data Pembeli:*
+Nama: ${custName}
+No. HP: ${custPhone}
+Alamat: ${custAddress}
+
+Mohon konfirmasi ketersediaan & instruksi pembayaran. Terima kasih!`;
+
+            const waNumber = formatWANumber(storeData.settings.whatsappNumber);
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`;
+
+            // Reset keranjang
+            cart = [];
+            appliedVoucher = null;
+            saveCart();
+            closeCartDrawer();
+            showToast('Pesanan berhasil dibuat! Mengalihkan ke WhatsApp Admin...');
+
+            window.open(waUrl, '_blank');
+        }
+
+        // Riwayat Pesanan Pelanggan
+        function openOrderHistoryModal() {
+            const container = document.getElementById('customer-orders-list');
+            if (!storeData.orders.length) {
+                container.innerHTML = `<p class="text-center text-gray-400 py-8 text-sm">Belum ada riwayat pesanan tercatat.</p>`;
+            } else {
+                container.innerHTML = storeData.orders.map(o => `
+                    <div class="bg-obsidian-950 border border-gold-500/25 rounded-xl p-4 space-y-2">
+                        <div class="flex justify-between items-center border-b border-gray-800 pb-2">
+                            <div>
+                                <span class="font-mono font-bold text-gold-400 text-sm">${o.id}</span>
+                                <span class="text-xs text-gray-500 ml-2">${o.date}</span>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-gold-500/20 text-gold-300">${o.status}</span>
+                        </div>
+                        <div class="text-xs text-gray-300 space-y-1">
+                            ${o.items.map(i => `<p>&bull; ${i.name} (${i.variant}) x${i.qty}</p>`).join('')}
+                        </div>
+                        <div class="pt-2 flex justify-between items-center text-xs">
+                            <span class="text-gray-400">Pembayaran: <strong class="text-gray-200">${o.paymentMethod}</strong></span>
+                            <span class="font-bold text-gold-400 text-sm">Total: ${formatRupiah(o.total)}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            document.getElementById('order-history-modal').classList.remove('hidden');
+        }
+
+        function closeOrderHistoryModal() {
+            document.getElementById('order-history-modal').classList.add('hidden');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // =====================================================================
+        // DASHBOARD ADMIN & AUTENTIKASI (josjis26 / admin01)
+        // =====================================================================
+        function toggleAdminView(showAdmin) {
+            const storeView = document.getElementById('storefront-view');
+            const adminView = document.getElementById('admin-view');
+
+            if (showAdmin) {
+                storeView.classList.add('hidden');
+                adminView.classList.remove('hidden');
+                if (isAdminAuthenticated) {
+                    showAdminDashboard();
+                } else {
+                    document.getElementById('admin-login-screen').classList.remove('hidden');
+                    document.getElementById('admin-dashboard-screen').classList.add('hidden');
+                }
+            } else {
+                adminView.classList.add('hidden');
+                storeView.classList.remove('hidden');
+                renderAllStorefront();
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('admin-username').value.trim();
+            const pass = document.getElementById('admin-password').value.trim();
+
+            if (user === 'josjis26' && pass === 'admin01') {
+                isAdminAuthenticated = true;
+                sessionStorage.setItem('josjis_admin_auth', 'true');
+                showToast('Selamat datang kembali, Admin Galeri Batik Josjis!');
+                showAdminDashboard();
+            } else {
+                showToast('Username atau Password Admin salah!', 'error');
+            }
+        }
+
+        function handleAdminLogout() {
+            isAdminAuthenticated = false;
+            sessionStorage.removeItem('josjis_admin_auth');
+            document.getElementById('admin-username').value = '';
+            document.getElementById('admin-password').value = '';
+            toggleAdminView(false);
+            showToast('Anda telah keluar dari Panel Admin.');
+        }
+
+        function showAdminDashboard() {
+            document.getElementById('admin-login-screen').classList.add('hidden');
+            document.getElementById('admin-dashboard-screen').classList.remove('hidden');
+            renderAdminAll();
+        }
+
+        function switchAdminTab(tabName) {
+            document.querySelectorAll('.admin-section').forEach(sec => sec.classList.add('hidden'));
+            document.getElementById(`admin-tab-${tabName}`).classList.remove('hidden');
+
+            document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+                if (btn.dataset.admintab === tabName) {
+                    btn.className = 'admin-tab-btn active-tab flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-gold-500 text-black whitespace-nowrap';
+                } else {
+                    btn.className = 'admin-tab-btn flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-gray-300 hover:bg-obsidian-800 whitespace-nowrap';
+                }
+            });
+            renderAdminAll();
+        }
+
+        function renderAdminAll() {
+            renderAdminOverview();
+            renderAdminProducts();
+            renderAdminOrders();
+            renderAdminCategoriesAndVouchers();
+            renderAdminBannersAndTestimonials();
+            populateAdminSettingsForm();
+        }
+
+        // 1. Admin Ringkasan & Laporan
+        function renderAdminOverview() {
+            const totalRevenue = storeData.orders
+                .filter(o => o.status !== 'Dibatalkan')
+                .reduce((sum, o) => sum + o.total, 0);
+            const totalOrders = storeData.orders.length;
+            const totalProducts = storeData.products.length;
+            const totalStock = storeData.products.reduce((sum, p) => sum + Number(p.stock), 0);
+
+            document.getElementById('admin-kpi-cards').innerHTML = `
+                <div class="bg-obsidian-900 border border-gold-500/30 rounded-2xl p-5">
+                    <span class="text-xs text-gray-400">Total Pendapatan</span>
+                    <p class="font-serif text-2xl font-bold text-gold-400 mt-1">${formatRupiah(totalRevenue)}</p>
+                </div>
+                <div class="bg-obsidian-900 border border-gold-500/30 rounded-2xl p-5">
+                    <span class="text-xs text-gray-400">Total Pesanan</span>
+                    <p class="font-serif text-2xl font-bold text-white mt-1">${totalOrders} Pesanan</p>
+                </div>
+                <div class="bg-obsidian-900 border border-gold-500/30 rounded-2xl p-5">
+                    <span class="text-xs text-gray-400">Katalog Produk</span>
+                    <p class="font-serif text-2xl font-bold text-white mt-1">${totalProducts} Model</p>
+                </div>
+                <div class="bg-obsidian-900 border border-gold-500/30 rounded-2xl p-5">
+                    <span class="text-xs text-gray-400">Total Stok Gudang</span>
+                    <p class="font-serif text-2xl font-bold text-emerald-400 mt-1">${totalStock} Pcs</p>
+                </div>
+            `;
+
+            document.getElementById('overview-orders-table').innerHTML = storeData.orders.map(o => `
+                <tr>
+                    <td class="py-3 px-3 font-mono text-gold-400 font-semibold">${o.id}</td>
+                    <td class="py-3 px-3 text-xs text-gray-400">${o.date}</td>
+                    <td class="py-3 px-3">${o.customerName}</td>
+                    <td class="py-3 px-3 font-semibold">${formatRupiah(o.total)}</td>
+                    <td class="py-3 px-3 text-xs">${o.paymentMethod}</td>
+                    <td class="py-3 px-3"><span class="px-2.5 py-1 rounded-lg text-xs bg-gold-500/20 text-gold-300">${o.status}</span></td>
+                </tr>
+            `).join('');
+        }
+
+        function exportSalesReportCSV() {
+            const headers = ['ID Order', 'Tanggal', 'Nama Pelanggan', 'No HP', 'Alamat', 'Total', 'Metode Pembayaran', 'Status'];
+            const rows = storeData.orders.map(o => [
+                o.id, `"${o.date}"`, `"${o.customerName}"`, `"${o.customerPhone}"`, `"${o.customerAddress}"`, o.total, `"${o.paymentMethod}"`, `"${o.status}"`
+            ]);
+            const csvContent = 'data:text/csv;charset=utf-8,' + [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement('a');
+            link.setAttribute('href', encodedUri);
+            link.setAttribute('download', 'laporan_penjualan_galeri_batik_josjis.csv');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('Laporan penjualan CSV berhasil diunduh!');
+        }
+
+        // 2. Admin Kelola Produk
+        function renderAdminProducts() {
+            document.getElementById('admin-products-table').innerHTML = storeData.products.map(p => `
+                <tr>
+                    <td class="py-3 px-3">
+                        <img src="${p.image}" class="w-12 h-14 rounded-lg object-cover border border-gold-500/30">
+                    </td>
+                    <td class="py-3 px-3">
+                        <p class="font-semibold text-white">${p.name}</p>
+                        <p class="text-[11px] text-gray-400">Ukuran: ${p.sizes.join(', ')}</p>
+                    </td>
+                    <td class="py-3 px-3 text-xs text-gold-300">${p.category}</td>
+                    <td class="py-3 px-3">
+                        ${p.discountPrice > 0 ? `<span class="block text-xs text-gray-500 line-through">${formatRupiah(p.price)}</span><span class="font-bold text-gold-400">${formatRupiah(p.discountPrice)}</span>` : `<span class="font-bold text-white">${formatRupiah(p.price)}</span>`}
+                    </td>
+                    <td class="py-3 px-3 font-semibold ${p.stock < 5 ? 'text-red-400' : 'text-emerald-400'}">${p.stock}</td>
+                    <td class="py-3 px-3"><span class="px-2 py-0.5 rounded bg-obsidian-800 text-xs">${p.tag}</span></td>
+                    <td class="py-3 px-3 text-right space-x-2">
+                        <button onclick="openProductFormModal('${p.id}')" class="px-3 py-1.5 rounded-lg bg-obsidian-800 border border-gold-500/40 text-gold-300 hover:bg-gold-500 hover:text-black text-xs">
+                            <i class="fa-solid fa-pen"></i> Edit
+                        </button>
+                        <button onclick="deleteProduct('${p.id}')" class="px-3 py-1.5 rounded-lg bg-red-950/70 border border-red-500/40 text-red-300 hover:bg-red-800 text-xs">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function openProductFormModal(productId = null) {
+            const catSelect = document.getElementById('prod-category');
+            catSelect.innerHTML = storeData.categories.map(c => `<option value="${c.name}">${c.name}</option>`).join('');
+
+            if (productId) {
+                const p = storeData.products.find(item => item.id === productId);
+                document.getElementById('product-form-title').textContent = 'Edit Produk Batik';
+                document.getElementById('prod-id').value = p.id;
+                document.getElementById('prod-name').value = p.name;
+                document.getElementById('prod-category').value = p.category;
+                document.getElementById('prod-price').value = p.price;
+                document.getElementById('prod-discount-price').value = p.discountPrice || 0;
+                document.getElementById('prod-stock').value = p.stock;
+                document.getElementById('prod-tag').value = p.tag;
+                document.getElementById('prod-sizes').value = p.sizes.join(', ');
+                document.getElementById('prod-colors').value = p.colors.join(', ');
+                document.getElementById('prod-image-url').value = p.image;
+                document.getElementById('prod-desc').value = p.description;
+            } else {
+                document.getElementById('product-form-title').textContent = 'Tambah Produk Batik Baru';
+                document.getElementById('prod-id').value = '';
+                document.getElementById('prod-name').value = '';
+                document.getElementById('prod-price').value = '';
+                document.getElementById('prod-discount-price').value = 0;
+                document.getElementById('prod-stock').value = 15;
+                document.getElementById('prod-tag').value = 'Terbaru';
+                document.getElementById('prod-sizes').value = 'S, M, L, XL, XXL';
+                document.getElementById('prod-colors').value = 'Hitam Emas, Sogan Klasik';
+                document.getElementById('prod-image-url').value = 'https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80';
+                document.getElementById('prod-desc').value = '';
+            }
+            document.getElementById('prod-image-file').value = '';
+            document.getElementById('admin-product-modal').classList.remove('hidden');
+        }
+
+        function closeProductFormModal() {
+            document.getElementById('admin-product-modal').classList.add('hidden');
+        }
+
+        // Konversi upload file gambar lokal ke Data URL agar bisa langsung tampil & tersimpan
+        function handleProductImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('prod-image-url').value = e.target.result;
+                showToast('Foto produk berhasil dimuat!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveProductForm(e) {
+            e.preventDefault();
+            const id = document.getElementById('prod-id').value;
+            const productObj = {
+                id: id || 'p-' + Date.now(),
+                name: document.getElementById('prod-name').value.trim(),
+                category: document.getElementById('prod-category').value,
+                price: Number(document.getElementById('prod-price').value),
+                discountPrice: Number(document.getElementById('prod-discount-price').value) || 0,
+                stock: Number(document.getElementById('prod-stock').value),
+                tag: document.getElementById('prod-tag').value,
+                sizes: document.getElementById('prod-sizes').value.split(',').map(s => s.trim()).filter(Boolean),
+                colors: document.getElementById('prod-colors').value.split(',').map(c => c.trim()).filter(Boolean),
+                image: document.getElementById('prod-image-url').value.trim() || 'https://placehold.co/600x750/161616/d4a336?text=Batik+Josjis',
+                description: document.getElementById('prod-desc').value.trim()
+            };
+
+            if (id) {
+                const idx = storeData.products.findIndex(p => p.id === id);
+                if (idx !== -1) storeData.products[idx] = productObj;
+                showToast('Produk berhasil diperbarui!');
+            } else {
+                storeData.products.unshift(productObj);
+                showToast('Produk baru berhasil ditambahkan!');
+            }
+
+            saveStoreData();
+            renderAdminProducts();
+            closeProductFormModal();
+        }
+
+        function deleteProduct(id) {
+            storeData.products = storeData.products.filter(p => p.id !== id);
+            saveStoreData();
+            renderAdminProducts();
+            showToast('Produk telah dihapus.');
+        }
+
+        // 3. Admin Kelola Pesanan
+        function renderAdminOrders() {
+            const statuses = ['Menunggu Konfirmasi', 'Diproses', 'Dikirim', 'Selesai', 'Dibatalkan'];
+            document.getElementById('admin-orders-table').innerHTML = storeData.orders.map((o, idx) => `
+                <tr>
+                    <td class="py-3 px-3 align-top">
+                        <span class="font-mono font-bold text-gold-400">${o.id}</span>
+                        <span class="block text-[11px] text-gray-500 mt-0.5">${o.date}</span>
+                    </td>
+                    <td class="py-3 px-3 align-top">
+                        <p class="font-semibold text-white">${o.customerName}</p>
+                        <p class="text-xs text-emerald-400">${o.customerPhone}</p>
+                        <p class="text-xs text-gray-400 max-w-xs mt-0.5">${o.customerAddress}</p>
+                    </td>
+                    <td class="py-3 px-3 align-top text-xs space-y-1">
+                        ${o.items.map(i => `<p>&bull; ${i.name} (${i.variant}) <strong>x${i.qty}</strong></p>`).join('')}
+                    </td>
+                    <td class="py-3 px-3 align-top">
+                        <p class="font-bold text-gold-400">${formatRupiah(o.total)}</p>
+                        <p class="text-[11px] text-gray-400">${o.shippingMethod} &bull; ${o.paymentMethod}</p>
+                    </td>
+                    <td class="py-3 px-3 align-top">
+                        <select onchange="updateOrderStatus(${idx}, this.value)" class="bg-obsidian-950 border border-gold-500/40 rounded-lg px-2.5 py-1.5 text-xs text-white">
+                            ${statuses.map(st => `<option value="${st}" ${o.status === st ? 'selected' : ''}>${st}</option>`).join('')}
+                        </select>
+                    </td>
+                    <td class="py-3 px-3 align-top text-right space-x-1.5">
+                        <button onclick="chatCustomerWA('${o.customerPhone}', '${o.customerName}', '${o.id}', '${o.status}')" class="px-2.5 py-1.5 rounded-lg bg-[#25D366]/20 border border-[#25D366]/50 text-[#25D366] text-xs" title="Hubungi Pembeli">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                        <button onclick="deleteOrder(${idx})" class="px-2.5 py-1.5 rounded-lg bg-red-950/60 border border-red-500/30 text-red-300 text-xs" title="Hapus Pesanan">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function updateOrderStatus(idx, newStatus) {
+            storeData.orders[idx].status = newStatus;
+            saveStoreData();
+            renderAdminOverview();
+            showToast(`Status pesanan ${storeData.orders[idx].id} diubah menjadi "${newStatus}".`);
+        }
+
+        function deleteOrder(idx) {
+            storeData.orders.splice(idx, 1);
+            saveStoreData();
+            renderAdminOrders();
+            renderAdminOverview();
+            showToast('Data pesanan dihapus.');
+        }
+
+        function chatCustomerWA(phone, name, orderId, status) {
+            const wa = formatWANumber(phone);
+            const msg = encodeURIComponent(`Halo Kak *${name}*, kami dari *${storeData.settings.brandName}* menginformasikan bahwa pesanan Anda (*${orderId}*) saat ini berstatus: *${status}*. Terima kasih!`);
+            window.open(`https://wa.me/${wa}?text=${msg}`, '_blank');
+        }
+
+        // Helper Unggah File dari Galeri ke Input Teks
+        function handleFileToInput(event, targetInputId) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const target = document.getElementById(targetInputId);
+                if (target) {
+                    target.value = e.target.result;
+                    target.dispatchEvent(new Event('change'));
+                }
+                showToast('Gambar dari galeri berhasil dimuat!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // 4. Admin Kategori & Voucher (Dapat Diedit Langsung, Unggah Galeri, & Dihapus)
+        function renderAdminCategoriesAndVouchers() {
+            document.getElementById('admin-categories-table').innerHTML = storeData.categories.map((c, idx) => `
+                <tr>
+                    <td class="py-2.5 px-3">
+                        <img src="${c.image || 'https://placehold.co/100x100/161616/d4a336?text=Cat'}" class="w-11 h-11 rounded-lg object-cover border border-gold-500/30">
+                    </td>
+                    <td class="py-2.5 px-3">
+                        <input type="text" value="${c.name}" onchange="updateCategoryField(${idx}, 'name', this.value)" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-3 py-1.5 text-sm text-white font-semibold w-full max-w-xs">
+                    </td>
+                    <td class="py-2.5 px-3">
+                        <div class="flex items-center gap-2">
+                            <input type="file" accept="image/*" onchange="handleFileToInput(event, 'cat-img-${idx}')" class="text-[11px] text-gray-300 w-24 shrink-0">
+                            <input type="text" id="cat-img-${idx}" value="${c.image || ''}" onchange="updateCategoryField(${idx}, 'image', this.value)" placeholder="URL Foto Kategori" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1.5 text-xs text-gray-300 w-full">
+                        </div>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                        <button onclick="deleteCategory(${idx})" class="px-2.5 py-1.5 rounded-lg bg-red-950/60 border border-red-500/30 text-red-300 text-xs">Hapus</button>
+                    </td>
+                </tr>
+            `).join('');
+
+            document.getElementById('admin-vouchers-table').innerHTML = storeData.vouchers.map((v, idx) => `
+                <tr>
+                    <td class="py-2.5 px-3">
+                        <input type="text" value="${v.code}" onchange="updateVoucherField(${idx}, 'code', this.value.toUpperCase())" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1 font-mono font-bold text-gold-400 text-xs uppercase w-32">
+                    </td>
+                    <td class="py-2.5 px-3 text-xs">
+                        <select onchange="updateVoucherField(${idx}, 'type', this.value)" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2 py-1 text-xs text-white">
+                            <option value="percent" ${v.type === 'percent' ? 'selected' : ''}>Persentase (%)</option>
+                            <option value="fixed" ${v.type === 'fixed' ? 'selected' : ''}>Nominal (Rp)</option>
+                        </select>
+                    </td>
+                    <td class="py-2.5 px-3 text-xs">
+                        <input type="number" value="${v.value}" onchange="updateVoucherField(${idx}, 'value', Number(this.value))" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1 text-xs text-emerald-400 font-semibold w-28">
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                        <button onclick="deleteVoucher(${idx})" class="px-2.5 py-1 rounded bg-red-950/60 text-red-300 text-xs">Hapus</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function updateCategoryField(idx, field, value) {
+            const oldName = storeData.categories[idx].name;
+            storeData.categories[idx][field] = value.trim();
+            if (field === 'name' && oldName !== value.trim()) {
+                storeData.products.forEach(p => {
+                    if (p.category === oldName) p.category = value.trim();
+                });
+            }
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast('Perubahan kategori disimpan!');
+        }
+
+        function updateVoucherField(idx, field, value) {
+            storeData.vouchers[idx][field] = value;
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast('Voucher diperbarui!');
+        }
+
+        function addCategory(e) {
+            e.preventDefault();
+            const name = document.getElementById('new-cat-name').value.trim();
+            const image = document.getElementById('new-cat-img').value.trim();
+            storeData.categories.push({ id: 'cat-' + Date.now(), name, image });
+            document.getElementById('new-cat-name').value = '';
+            document.getElementById('new-cat-img').value = '';
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast('Kategori baru ditambahkan!');
+        }
+
+        function deleteCategory(idx) {
+            storeData.categories.splice(idx, 1);
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast('Kategori dihapus.');
+        }
+
+        function addVoucher(e) {
+            e.preventDefault();
+            const code = document.getElementById('new-voucher-code').value.trim().toUpperCase();
+            const type = document.getElementById('new-voucher-type').value;
+            const value = Number(document.getElementById('new-voucher-value').value);
+            storeData.vouchers.push({ id: 'v-' + Date.now(), code, type, value });
+            document.getElementById('new-voucher-code').value = '';
+            document.getElementById('new-voucher-value').value = '';
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast(`Voucher "${code}" berhasil dibuat!`);
+        }
+
+        function deleteVoucher(idx) {
+            storeData.vouchers.splice(idx, 1);
+            saveStoreData();
+            renderAdminCategoriesAndVouchers();
+            showToast('Voucher dihapus.');
+        }
+
+        // 5. Admin Banner & Testimoni (Dapat Diedit Langsung, Unggah Galeri, & Dihapus)
+        function renderAdminBannersAndTestimonials() {
+            document.getElementById('admin-banners-list').innerHTML = storeData.banners.map((b, idx) => `
+                <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 bg-obsidian-950 border border-gold-500/20 p-4 rounded-xl">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 w-full">
+                        <img src="${b.image}" class="w-28 h-16 rounded-lg object-cover border border-gold-500/30 shrink-0">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 w-full">
+                            <input type="text" value="${b.subtitle}" onchange="updateBannerField(${idx}, 'subtitle', this.value)" placeholder="Sub-judul" class="bg-obsidian-900 border border-gold-500/25 rounded-lg px-2.5 py-1.5 text-xs text-gold-300">
+                            <input type="text" value="${b.title}" onchange="updateBannerField(${idx}, 'title', this.value)" placeholder="Judul Banner" class="bg-obsidian-900 border border-gold-500/25 rounded-lg px-2.5 py-1.5 text-xs text-white font-bold">
+                            <input type="text" value="${b.desc}" onchange="updateBannerField(${idx}, 'desc', this.value)" placeholder="Deskripsi" class="bg-obsidian-900 border border-gold-500/25 rounded-lg px-2.5 py-1.5 text-xs text-gray-300">
+                            <div class="flex items-center gap-1.5 bg-obsidian-900 border border-gold-500/25 rounded-lg px-2 py-1">
+                                <input type="file" accept="image/*" onchange="handleFileToInput(event, 'edit-banner-img-${idx}')" class="text-[10px] text-gray-300 w-24 shrink-0">
+                                <input type="text" id="edit-banner-img-${idx}" value="${b.image}" onchange="updateBannerField(${idx}, 'image', this.value)" class="bg-transparent text-[11px] text-gray-300 focus:outline-none w-full">
+                            </div>
+                        </div>
+                    </div>
+                    <button onclick="deleteBanner(${idx})" class="px-3 py-1.5 rounded-lg bg-red-950/60 border border-red-500/30 text-red-300 text-xs shrink-0">Hapus</button>
+                </div>
+            `).join('');
+
+            document.getElementById('admin-testimonials-table').innerHTML = storeData.testimonials.map((t, idx) => `
+                <tr>
+                    <td class="py-2.5 px-3">
+                        <input type="text" value="${t.name}" onchange="updateTestimonialField(${idx}, 'name', this.value)" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1 text-xs font-semibold text-white w-full">
+                    </td>
+                    <td class="py-2.5 px-3">
+                        <input type="text" value="${t.city}" onchange="updateTestimonialField(${idx}, 'city', this.value)" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1 text-xs text-gray-300 w-full">
+                    </td>
+                    <td class="py-2.5 px-3">
+                        <input type="text" value="${t.text}" onchange="updateTestimonialField(${idx}, 'text', this.value)" class="bg-obsidian-950 border border-gold-500/30 rounded-lg px-2.5 py-1 text-xs text-gray-300 w-full">
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                        <button onclick="deleteTestimonial(${idx})" class="px-2.5 py-1 rounded bg-red-950/60 text-red-300 text-xs">Hapus</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function updateBannerField(idx, field, value) {
+            storeData.banners[idx][field] = value.trim();
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Banner promosi diperbarui!');
+        }
+
+        function updateTestimonialField(idx, field, value) {
+            storeData.testimonials[idx][field] = value.trim();
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Testimoni diperbarui!');
+        }
+
+        function addBanner(e) {
+            e.preventDefault();
+            storeData.banners.push({
+                id: 'b-' + Date.now(),
+                subtitle: document.getElementById('banner-subtitle').value.trim(),
+                title: document.getElementById('banner-title').value.trim(),
+                desc: document.getElementById('banner-desc').value.trim(),
+                image: document.getElementById('banner-img').value.trim()
+            });
+            e.target.reset();
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Banner promosi baru ditambahkan!');
+        }
+
+        function deleteBanner(idx) {
+            if (storeData.banners.length <= 1) {
+                showToast('Minimal harus ada 1 banner aktif.', 'error');
+                return;
+            }
+            storeData.banners.splice(idx, 1);
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Banner dihapus.');
+        }
+
+        function addTestimonial(e) {
+            e.preventDefault();
+            storeData.testimonials.push({
+                id: 't-' + Date.now(),
+                name: document.getElementById('testi-name').value.trim(),
+                city: document.getElementById('testi-city').value.trim(),
+                text: document.getElementById('testi-text').value.trim()
+            });
+            e.target.reset();
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Testimoni pelanggan ditambahkan!');
+        }
+
+        function deleteTestimonial(idx) {
+            storeData.testimonials.splice(idx, 1);
+            saveStoreData();
+            renderAdminBannersAndTestimonials();
+            showToast('Testimoni dihapus.');
+        }
+
+        // 6. Admin Pengaturan Toko, WhatsApp & Metode Pembayaran
+        function handleLogoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('set-logo-url').value = e.target.result;
+                showToast('File logo berhasil dimuat! Klik Simpan Semua Pengaturan untuk menerapkan.');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function populateAdminSettingsForm() {
+            const s = storeData.settings;
+            document.getElementById('set-brand-name').value = s.brandName;
+            document.getElementById('set-brand-subtitle').value = s.brandSubtitle || 'Pekalongan Heritage';
+            document.getElementById('set-logo-url').value = s.logoUrl || '';
+            document.getElementById('set-wa-number').value = s.whatsappNumber;
+            document.getElementById('set-tagline').value = s.tagline;
+            document.getElementById('set-description').value = s.description;
+            document.getElementById('set-about-img').value = s.aboutImage || '';
+            document.getElementById('set-promo-title').value = s.promoTitle;
+            document.getElementById('set-promo-desc').value = s.promoDesc;
+            document.getElementById('set-address').value = s.address;
+            document.getElementById('set-email').value = s.email;
+            document.getElementById('set-hours').value = s.hours;
+            document.getElementById('set-copyright').value = s.copyright;
+            document.getElementById('set-ig').value = s.socials.instagram || '';
+            document.getElementById('set-tiktok').value = s.socials.tiktok || '';
+            document.getElementById('set-fb').value = s.socials.facebook || '';
+            document.getElementById('set-marketplace').value = s.socials.marketplace || '';
+
+            document.getElementById('admin-payment-settings').innerHTML = s.paymentMethods.map((m, idx) => `
+                <div class="p-4 rounded-xl bg-obsidian-950 border border-gold-500/20 space-y-2">
+                    <label class="flex items-center justify-between cursor-pointer">
+                        <span class="font-semibold text-sm text-white">${m.name}</span>
+                        <input type="checkbox" id="pay-enable-${idx}" ${m.enabled ? 'checked' : ''} class="w-4 h-4 accent-amber-500">
+                    </label>
+                    <input type="text" id="pay-info-${idx}" value="${m.info}" class="w-full bg-obsidian-900 border border-gold-500/25 rounded-lg px-3 py-2 text-xs text-gray-300">
+                </div>
+            `).join('');
+        }
+
+        function saveStoreSettings(e) {
+            e.preventDefault();
+            const s = storeData.settings;
+            s.brandName = document.getElementById('set-brand-name').value.trim();
+            s.brandSubtitle = document.getElementById('set-brand-subtitle').value.trim();
+            s.logoUrl = document.getElementById('set-logo-url').value.trim();
+            s.whatsappNumber = document.getElementById('set-wa-number').value.trim();
+            s.tagline = document.getElementById('set-tagline').value.trim();
+            s.description = document.getElementById('set-description').value.trim();
+            s.aboutImage = document.getElementById('set-about-img').value.trim();
+            s.promoTitle = document.getElementById('set-promo-title').value.trim();
+            s.promoDesc = document.getElementById('set-promo-desc').value.trim();
+            s.address = document.getElementById('set-address').value.trim();
+            s.email = document.getElementById('set-email').value.trim();
+            s.hours = document.getElementById('set-hours').value.trim();
+            s.copyright = document.getElementById('set-copyright').value.trim();
+            s.socials = {
+                instagram: document.getElementById('set-ig').value.trim(),
+                tiktok: document.getElementById('set-tiktok').value.trim(),
+                facebook: document.getElementById('set-fb').value.trim(),
+                marketplace: document.getElementById('set-marketplace').value.trim()
+            };
+
+            s.paymentMethods.forEach((m, idx) => {
+                m.enabled = document.getElementById(`pay-enable-${idx}`).checked;
+                m.info = document.getElementById(`pay-info-${idx}`).value.trim();
+            });
+
+            saveStoreData();
+            showToast('Seluruh pengaturan toko & WhatsApp berhasil diperbarui!');
+        }
+
+        // Inisialisasi Aplikasi saat Halaman Dimuat
+        window.addEventListener('DOMContentLoaded', () => {
+            renderAllStorefront();
+        });
+    </script>
+</body>
+</html>
